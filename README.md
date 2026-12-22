@@ -7,6 +7,6 @@
 ## Tech Stack
 
 <picture>
-  <source media="(max-width: 767px)" srcset="https://github.com/tanvirmahmud55/tanvirmahmud55/raw/refs/heads/main/profile-stack-mobile.svg">
-  <img src="https://github.com/tanvirmahmud55/tanvirmahmud55/raw/refs/heads/main/profile-stack.svg" alt="Design and AI: Figma, Claude. Frontend: TypeScript, React, Next.js, Tailwind CSS. Backend and data: Node.js, PostgreSQL, Supabase, Prisma. Workflow: VS Code, Git, GitHub, Vercel.">
+  <source media="(max-width: 767px)" srcset="profile-stack-mobile.svg">
+  <img src="profile-stack.svg" alt="Design and AI: Figma, Claude. Frontend: TypeScript, React, Next.js, Tailwind CSS. Backend and data: Node.js, PostgreSQL, Supabase, Prisma. Workflow: VS Code, Git, GitHub, Vercel.">
 </picture>
