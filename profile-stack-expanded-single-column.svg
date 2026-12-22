@@ -257,7 +257,7 @@
 <rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
 <rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
 <text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Mobile Development</text>
-<text x="28" y="49" font-size="14" fill="#BDB7B5">Future app architecture</text>
+<text x="28" y="49" font-size="14" fill="#BDB7B5">Selected app architecture</text>
 <svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#react" x="-14" y="7" width="28" height="28"/>
