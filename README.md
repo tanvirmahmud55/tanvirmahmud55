@@ -6,4 +6,7 @@
 
 ## Tech Stack
 
-![Design and AI: Figma, Claude. Frontend: TypeScript, React, Next.js, Tailwind CSS. Backend and data: Node.js, PostgreSQL, Supabase, Prisma. Workflow: VS Code, Git, GitHub, Vercel.](profile-stack.svg)
+<picture>
+  <source media="(max-width: 767px)" srcset="profile-stack-mobile.svg">
+  <img src="profile-stack.svg" alt="Design and AI: Figma, Claude. Frontend: TypeScript, React, Next.js, Tailwind CSS. Backend and data: Node.js, PostgreSQL, Supabase, Prisma. Workflow: VS Code, Git, GitHub, Vercel.">
+</picture>
