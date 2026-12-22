@@ -30,17 +30,21 @@
   .mist1{animation:fog 12s ease-in-out infinite alternate}
   .mist2{animation:fog 17s ease-in-out 2s infinite alternate-reverse}
   .light{animation:breathing 7s ease-in-out infinite alternate}
-  .ripples{animation:water 9s ease-in-out infinite alternate}
+  .surfaceWater{animation:flow 19s linear infinite}
+  .fine{animation:flow 14s linear infinite, shimmer 5.7s ease-in-out infinite alternate}
+  .crosswave{animation:cross 21s linear infinite}
+  @keyframes flow{to{transform:translateY(-116px)}}
+  @keyframes cross{from{transform:translateY(-116px)}to{transform:translateY(0)}}
+  @keyframes shimmer{from{opacity:.23}to{opacity:.43}}
   @keyframes arrive{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
   @keyframes gleam{0%,22%{transform:translateX(-190px)}65%,100%{transform:translateX(550px)}}
   @keyframes fog{from{transform:translateX(-10px);opacity:.58}to{transform:translateX(14px);opacity:1}}
   @keyframes breathing{from{opacity:.65}to{opacity:1}}
-  @keyframes water{from{transform:translateX(-8px);opacity:.5}to{transform:translateX(8px);opacity:.9}}
-  @media(prefers-reduced-motion:reduce){.identity,.role,.shine,.mist1,.mist2,.light,.ripples{animation:none!important}.shine,.current{display:none}}
+  @media(prefers-reduced-motion:reduce){.identity,.role,.shine,.mist1,.mist2,.light,.surfaceWater,.crosswave{animation:none!important}.shine{display:none}}
 
   .branch,.frond{transform-origin:0 0;animation:breeze 7.8s ease-in-out infinite}
   .frond{animation-name:rustle;animation-duration:5.7s}
-  .dish{transform-origin:0px 22px;animation:track 19s ease-in-out infinite}
+  .dish{transform-origin:0px 22px;animation:track 26s ease-in-out infinite}
   .beacon{animation:signal 3.8s ease-in-out infinite}
   @keyframes breeze{0%,100%{transform:rotate(-1deg) translateX(-.6px)}36%{transform:rotate(2.4deg) translateX(1.6px)}58%{transform:rotate(.4deg)}72%{transform:rotate(1.2deg) translateX(.7px)}}
   @keyframes rustle{0%,100%{transform:rotate(-1.8deg)}38%{transform:rotate(3.4deg)}60%{transform:rotate(.5deg)}73%{transform:rotate(1.7deg)}}
@@ -74,20 +78,28 @@
 <linearGradient id="pool" x2="0" y2="1"><stop stop-color="#E9B19F"/><stop offset=".27" stop-color="#D97757"/><stop offset=".53" stop-color="#B5654B"/><stop offset="1" stop-color="#4B2F27"/></linearGradient>
 <path id="stream" d="M561 122Q530 126 557 130C634 137 539 140 501 148Q468 155 520 162C593 175 462 177 445 193L447 226H619Q554 214 609 195Q652 179 589 164C534 156 529 155 578 148Q634 138 574 131Q542 126 568 122Z" fill="url(#pool)"/>
 <clipPath id="poolclip"><use xlink:href="#stream"/></clipPath>
+<defs>
+<linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0">
+<stop stop-color="#321F1C"/><stop offset=".27" stop-color="#783F32"/><stop offset=".49" stop-color="#E99676"/><stop offset=".6" stop-color="#F5BAA1"/><stop offset=".78" stop-color="#A6523B"/><stop offset="1" stop-color="#39211C"/></linearGradient>
+<filter id="wavefield" filterUnits="userSpaceOnUse" x="430" y="0" width="208" height="116" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".019 .24" numOctaves="2" seed="14" stitchTiles="stitch" result="n"/>
+<feColorMatrix in="n" values="0 0 0 0 1 0 0 0 0 .89 0 0 0 0 .8 0 4.8 0 0 -2.39"/>
+</filter>
+<filter id="undulation" filterUnits="userSpaceOnUse" x="430" y="0" width="208" height="116" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency=".011 .11" numOctaves="2" seed="7" stitchTiles="stitch"/>
+<feColorMatrix values="0 0 0 0 .16 0 0 0 0 .09 0 0 0 0 .075 3.6 0 0 0 -1.44"/>
+</filter>
+<g id="glints"><rect x="430" width="208" height="116" filter="url(#wavefield)"/></g>
+<g id="swells"><rect x="430" width="208" height="116" filter="url(#undulation)"/></g>
+</defs>
 <g clip-path="url(#poolclip)">
-<path fill="#352320" opacity=".62" d="M474 145L510 149L504 154L521 152L528 161L490 158ZM558 150L589 149L589 156L610 157L620 178L625 194L643 170L626 133ZM415 184L499 175L494 190L488 187L483 210L468 202L464 226H410ZM584 198L590 220L570 214L565 226H623Z"/>
-<path d="M554 126l15 1-10 1 21 2-23 1 24 3-14 1 14 2-29 2 22 2-33 3 12 1-30 3 18 2-36 2 30 1-17 2 21 1-15 2 28 2-17 1 35 3-21 2 42 2-38 2 27 2-48 3 37 2-56 3 43 2-52 4 38 1-30 3 47 1-62 4 41 2-16 2 38 2-31 2 44 2-25 2 21 2-52 4 29 2-49 5" fill="#E8AC99" opacity=".48"/>
-<g class="ripples" stroke-opacity=".52" stroke="#F7E1DA" fill="none" stroke-linecap="round"><path d="M546 135q12 1 23 0m-53 15q14 2 32 0m-30 4h11m-2 4q21 2 26 0m-6 9q18 3 26 1m-40 12q28 2 36-1m-68 8q18 2 28-1m-12 7q24 3 35-1m-46 14q17 2 32-1m-54 14q44 3 67-1"/><path opacity=".6" d="M584 173q18 3 36 0m-77 12q21 3 48 0m-34 14q14 3 38 0m-73 14q18 2 39 0m-93-16q10 2 24 0"/></g>
-<g class="current" fill="none" stroke="#FBE3DA" stroke-linecap="round"><g><animateMotion dur="13s" begin="-0s" repeatCount="indefinite" path="M495 228 C463 193 619 180 549 166 S516 149 566 141 S514 128 564 122"/><path d="M-13 0Q-3 1.8 11 0m3 0h4" stroke-width="1.35"><animateTransform attributeName="transform" type="scale" values="1.25;1;.49;.16" keyTimes="0;.34;.65;1" dur="13s" begin="-0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.82;.53;.72;0" keyTimes="0;.11;.48;.76;1" dur="13s" begin="-0s" repeatCount="indefinite"/></path></g>
-<g><animateMotion dur="13s" begin="-1.625s" repeatCount="indefinite" path="M512 228 C463 193 619 180 549 166 S516 149 566 141 S514 128 564 122"/><path d="M-13 0Q-3 1.8 11 0m3 0h4" stroke-width="1.35"><animateTransform attributeName="transform" type="scale" values="1.25;1;.49;.16" keyTimes="0;.34;.65;1" dur="13s" begin="-1.625s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.82;.53;.72;0" keyTimes="0;.11;.48;.76;1" dur="13s" begin="-1.625s" repeatCount="indefinite"/></path></g>
-<g><animateMotion dur="13s" begin="-3.25s" repeatCount="indefinite" path="M529 228 C463 193 619 180 549 166 S516 149 566 141 S514 128 564 122"/><path d="M-13 0Q-3 1.8 11 0m3 0h4" stroke-width="1.35"><animateTransform attributeName="transform" type="scale" values="1.25;1;.49;.16" keyTimes="0;.34;.65;1" dur="13s" begin="-3.25s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.82;.53;.72;0" keyTimes="0;.11;.48;.76;1" dur="13s" begin="-3.25s" repeatCount="indefinite"/></path></g>
-<g><animateMotion dur="13s" begin="-4.875s" repeatCount="indefinite" path="M546 228 C463 193 619 180 549 166 S516 149 566 141 S514 128 564 122"/><path d="M-13 0Q-3 1.8 11 0m3 0h4" stroke-width="1.35"><animateTransform attributeName="transform" type="scale" values="1.25;1;.49;.16" keyTimes="0;.34;.65;1" dur="13s" begin="-4.875s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.82;.53;.72;0" keyTimes="0;.11;.48;.76;1" dur="13s" begin="-4.875s" repeatCount="indefinite"/></path></g>
-<g><animateMotion dur="13s" begin="-6.5s" repeatCount="indefinite" path="M495 228 C463 193 619 180 549 166 S516 149 566 141 S514 128 564 122"/><path d="M-13 0Q-3 1.8 11 0m3 0h4" stroke-width="1.35"><animateTransform attributeName="transform" type="scale" values="1.25;1;.49;.16" keyTimes="0;.34;.65;1" dur="13s" begin="-6.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.82;.53;.72;0" keyTimes="0;.11;.48;.76;1" dur="13s" begin="-6.5s" repeatCount="indefinite"/></path></g>
-<g><animateMotion dur="13s" begin="-8.125s" repeatCount="indefinite" path="M512 228 C463 193 619 180 549 166 S516 149 566 141 S514 128 564 122"/><path d="M-13 0Q-3 1.8 11 0m3 0h4" stroke-width="1.35"><animateTransform attributeName="transform" type="scale" values="1.25;1;.49;.16" keyTimes="0;.34;.65;1" dur="13s" begin="-8.125s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.82;.53;.72;0" keyTimes="0;.11;.48;.76;1" dur="13s" begin="-8.125s" repeatCount="indefinite"/></path></g>
-<g><animateMotion dur="13s" begin="-9.75s" repeatCount="indefinite" path="M529 228 C463 193 619 180 549 166 S516 149 566 141 S514 128 564 122"/><path d="M-13 0Q-3 1.8 11 0m3 0h4" stroke-width="1.35"><animateTransform attributeName="transform" type="scale" values="1.25;1;.49;.16" keyTimes="0;.34;.65;1" dur="13s" begin="-9.75s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.82;.53;.72;0" keyTimes="0;.11;.48;.76;1" dur="13s" begin="-9.75s" repeatCount="indefinite"/></path></g>
-<g><animateMotion dur="13s" begin="-11.375s" repeatCount="indefinite" path="M546 228 C463 193 619 180 549 166 S516 149 566 141 S514 128 564 122"/><path d="M-13 0Q-3 1.8 11 0m3 0h4" stroke-width="1.35"><animateTransform attributeName="transform" type="scale" values="1.25;1;.49;.16" keyTimes="0;.34;.65;1" dur="13s" begin="-11.375s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.82;.53;.72;0" keyTimes="0;.11;.48;.76;1" dur="13s" begin="-11.375s" repeatCount="indefinite"/></path></g></g></g>
+<rect x="442" y="121" width="183" height="107" fill="url(#reflection)" opacity=".65"/>
+<g class="surfaceWater" opacity=".48"><use xlink:href="#swells" y="118"/><use xlink:href="#swells" y="234"/></g>
+<g class="surfaceWater fine" opacity=".34"><use xlink:href="#glints" y="118"/><use xlink:href="#glints" y="234"/></g>
+<g class="distant" opacity=".17" transform="matrix(.8 0 0 .55 110 58)"><g class="crosswave"><use xlink:href="#glints" y="0"/><use xlink:href="#glints" y="116"/><use xlink:href="#glints" y="232"/></g></g>
+</g>
 <g fill="#261C1B" stroke="#D97757" stroke-width=".7"><path d="M475 179l18-11 18 2 12 7-17 3zM580 199l8-6 10-1 8 6-14 2zM493 204l6-4 9 1 6 4zM562 151l6-3 11 3Z"/></g>
-<path d="M482 179q33 6 50-3M572 198q16 6 39 1m-123 5q14 5 32 1" fill="none" stroke="#DF8E74"/>
+<path d="M482 179q33 6 50-3M572 198q16 6 39 1m-123 5q14 5 32 1" fill="none" stroke="#DF8E74" stroke-opacity=".55"/>
 </g>
 <g fill="#251B1B"><use xlink:href="#grove" transform="translate(609 175) scale(0.43 0.64)"/><use xlink:href="#grove" transform="translate(620 184) scale(0.32 0.49)"/><use xlink:href="#fan" transform="translate(598 183) scale(0.32 0.31)"/></g>
 <g fill="#1E1818"><use xlink:href="#grove" transform="translate(469 183) scale(0.48 0.53)"/><use xlink:href="#fan" transform="translate(467 181) scale(0.44 0.49)"/></g>
@@ -121,11 +133,7 @@
 <path d="M621 114H805L795 121H631Z" fill="#211919"/>
 <rect x="644" y="125" width="97" height="44" rx="8" fill="#1D1718"/>
 <rect class="light" x="648" y="129" width="89" height="36" rx="5" fill="url(#glass)"/>
-<g stroke="none" fill="#2B1E1D">
-<path d="M648 157H737V165H648ZM696 128H699V159H696Z"/>
-<g transform="translate(672 143) rotate(-20)"><path d="M-21-4H-8V4H-21ZM8-4H21V4H8ZM-6-6H6V6H-6Z"/><path d="M-9 0H9M0 5V10M-4-8Q0-3 4-8" fill="none" stroke="#2B1E1D" stroke-width="2"/><path stroke="#CC7053" stroke-width=".8" d="M-17-4V4M-12-4V4M12-4V4M17-4V4M-21 0H-8M8 0H21"/></g>
-<rect x="702" y="133" width="31" height="20" rx="2"/><path d="M715 151h4v7h-4Z"/><g stroke="#DD8669" fill="none"><circle cx="712" cy="143" r="5"/><ellipse cx="712" cy="143" rx="9" ry="2.5" transform="rotate(-32 712 143)"/><path d="M722 138h8m-8 4h5m-5 4h7"/></g>
-<path stroke="#DC8264" d="M652 161h8m4 0h3m54 0h10"/></g>
+<path d="M677 128V166M708 128V166" stroke="#39201C" stroke-width="3.2"/>
 <path d="M750 177V141A17 17 0 0 1 784 141V177Z" fill="#261C1B"/>
 <path d="M755 177V141A12 12 0 0 1 779 141V177Z" fill="#53332A"/>
 <path d="M759 145V141A8 8 0 0 1 775 141V145Z" fill="url(#glass)"/>
