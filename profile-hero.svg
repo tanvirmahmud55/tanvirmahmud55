@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="226" viewBox="0 0 820 226" role="img" aria-labelledby="title description">
 <title id="title">Tanvir Mahmud — Product Designer &amp; Builder</title>
-<desc id="description">A low-contrast terracotta forest behind the name, a river winding beside a rounded copper observatory stamped TAMFAR, and a warm, animated laboratory scene.</desc>
+<desc id="description">A low-contrast terracotta forest behind the name, a river winding beside a mysterious forest workshop with the official TAMFAR wordmark, and a warm, animated laboratory scene.</desc>
 <defs>
   <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#201b1a"/><stop offset=".53" stop-color="#151719"/><stop offset="1" stop-color="#201916"/></linearGradient>
   <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#221B1B"/><stop offset=".55" stop-color="#5A352B"/><stop offset="1" stop-color="#D97757" stop-opacity=".3"/></linearGradient>
@@ -18,8 +18,6 @@
   <clipPath id="frame"><rect x=".5" y=".5" width="819" height="225" rx="17"/></clipPath>
   <clipPath id="name-mask"><text x="40" y="109" font-family="Georgia, Cambria, Times New Roman, serif" font-size="53" font-weight="700" letter-spacing="-1.6">Tanvir Mahmud</text></clipPath>
   <g id="pine"><path d="M0-65L-5-45L-3-46L-11-34L-5-36L-16-22L-8-25L-20-10L-7-13L-1-18L-1 0H2V-18L9-13L21-10L11-25L17-22L7-36L12-34L5-46L6-45Z"/></g>
-  <path id="river-shape" d="M574 119C556 130 534 138 538 149C541 160 579 168 573 180C568 192 537 208 503 226H616C633 209 633 194 608 178C585 164 558 154 558 148C556 140 576 130 588 119Z"/>
-  <clipPath id="waterclip"><use href="#river-shape" xlink:href="#river-shape"/></clipPath>
   <linearGradient id="dome" x1=".25" y1="0" x2=".7" y2="1"><stop stop-color="#BC7256"/><stop offset=".46" stop-color="#87503D"/><stop offset="1" stop-color="#493128"/></linearGradient>
   <linearGradient id="round-wall" x1="0" y1=".3" x2="1" y2=".6"><stop stop-color="#49332C"/><stop offset=".4" stop-color="#77503F"/><stop offset="1" stop-color="#382824"/></linearGradient>
   <linearGradient id="annex-roof" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B96F52"/><stop offset="1" stop-color="#57392F"/></linearGradient>
@@ -167,62 +165,43 @@
 <use href="#pine" xlink:href="#pine" transform="translate(795 149) scale(1.02)" fill="#3D2C27" opacity="1"/>
 <use href="#pine" xlink:href="#pine" transform="translate(813 158) scale(1.18)" fill="#3D2C27" opacity="1"/>
     <path d="M425 150C497 145 542 160 610 153C662 145 748 143 820 153V166C741 166 666 159 610 167C550 177 485 163 425 166Z" fill="url(#mist)" opacity=".58" class="mist2"/>
-    <!-- The river follows the valley to the LEFT of the laboratory. -->
-    <path d="M402 173C468 166 500 146 531 151C543 162 565 173 550 190L488 226H402Z" fill="#26231F"/>
-    <path d="M588 119C576 130 556 140 558 148C558 154 585 164 608 178C633 194 633 209 616 226H820V142C715 130 650 134 588 119Z" fill="#28221F"/>
-    <use href="#river-shape" xlink:href="#river-shape" fill="url(#river)" stroke="#D97757" stroke-opacity=".2" stroke-width=".7"/>
-    <g clip-path="url(#waterclip)" fill="none" stroke="#F7B99E" stroke-linecap="round" class="ripples">
-      <path d="M544 136h15M540 148h23M550 155h13M562 162h22M578 172h15M579 181h29M570 192h18M554 202h37M527 214h36M565 215h47M513 223h42M568 225h30" stroke-opacity=".55" stroke-width="1.1"/>
-      <path d="M545 143h5M556 157h7M583 179h10M582 187h12M568 197h17M534 211h17M592 219h15" stroke-opacity=".28" stroke-width="1.6"/>
-    </g>
-    <path d="M588 119C576 130 556 140 558 148C558 154 585 164 608 178C633 194 633 209 616 226" stroke="#B56C53" stroke-opacity=".43" fill="none" stroke-width="1.05"/>
-    <path d="M623 160C669 153 754 151 820 162L820 226H616C630 205 630 190 612 179Z" fill="#282320"/>
-    <ellipse class="light" cx="725" cy="137" rx="118" ry="85" fill="url(#lab-halo)"/>
-    <!-- Circular, eccentric observatory lab: copper dome, round annex, glass portholes -->
-    <g>
-      <ellipse cx="722" cy="176" rx="87" ry="15" fill="#171717" opacity=".76"/>
-      <ellipse cx="719" cy="168" rx="82" ry="13" fill="#52382F" stroke="#A6604C" stroke-opacity=".45" stroke-width=".9"/>
-      <path d="M637 168V173C637 180 673 184 719 184S801 180 801 173V168" fill="#352923"/>
-      <ellipse cx="719" cy="167" rx="82" ry="11" fill="#654337" stroke="#D97757" stroke-opacity=".46" stroke-width=".8"/>
-      <!-- Right auxiliary round pod -->
-      <path d="M765 120C765 110 775 102 788 102S810 110 810 120V154C810 161 800 166 788 166S765 161 765 154Z" fill="#392A26" stroke="#965A46" stroke-width=".85"/>
-      <path d="M763 120C764 108 775 97 788 97S812 108 812 120Q788 130 763 120Z" fill="url(#annex-roof)" stroke="#D97757" stroke-opacity=".75" stroke-width=".9"/>
-      <path d="M778 135Q778 129 785 129Q792 129 792 135V149Q785 153 778 148Z" fill="url(#glass)" class="light"/>
-      <path d="M799 137V150M785 129V151" stroke="#201C1B" stroke-width="1.35"/>
-      <!-- Main drum body -->
-      <path d="M641 100Q708 80 777 100V154Q777 174 709 174Q641 174 641 154Z" fill="url(#round-wall)" stroke="#B56F57" stroke-opacity=".78" stroke-width="1"/>
-      <path d="M645 136Q710 157 773 136V154Q773 169 709 169Q645 169 645 154Z" fill="#3B2B26"/>
-      <path d="M645 138Q710 157 773 138M641 151Q709 173 777 151" stroke="#D97757" fill="none" stroke-opacity=".40" stroke-width="1.05"/>
-      <!-- Wide, shaded signage belt follows the curved facade. -->
-      <rect x="649" y="112" width="120" height="27" rx="8" fill="#241D1B" stroke="#D97757" stroke-opacity=".70" stroke-width=".9"/>
-      <text x="709" y="131" font-family="Arial, Helvetica, sans-serif" font-size="18.7" font-weight="700" letter-spacing="1.55" text-anchor="middle" fill="#FBE1D4">TAMFAR</text>
-      <!-- Windows and circular front entry -->
-      <path d="M653 145Q653 140 660 140Q667 140 667 146V157Q660 160 653 155Z" fill="url(#glass)" class="light"/>
-      <path d="M674 148Q674 142 682 143Q689 144 689 150V163Q682 165 674 161Z" fill="url(#glass)" class="light"/>
-      <path d="M730 150Q730 144 737 143Q745 142 745 148V161Q737 165 730 163Z" fill="url(#glass)" class="light"/>
-      <path d="M751 146Q751 140 758 140Q765 140 765 145V155Q758 160 751 157Z" fill="url(#glass)" class="light"/>
-      <path d="M660 141V158M682 143V164M737 143V164M758 141V158" stroke="#221D1B" stroke-width="1.25"/>
-      <path d="M696 169V153A13 13 0 0 1 722 153V169Q709 175 696 169Z" fill="#211C1B" stroke="#D97757" stroke-opacity=".73" stroke-width="1"/>
-      <path d="M701 166V154A8 8 0 0 1 717 154V166Z" fill="url(#glass)" opacity=".55"/>
-      <path d="M709 147V169" stroke="#372821" stroke-width="1.3"/><circle cx="714" cy="160" r=".9" fill="#F5C6AF"/>
-      <!-- Distinctive copper hemispherical roof with radial shell segments -->
-      <path d="M636 101C640 62 670 43 709 43S779 62 782 101Q709 126 636 101Z" fill="url(#dome)" stroke="#D97757" stroke-width="1.1" stroke-opacity=".94"/>
-      <path d="M650 97C655 71 671 54 693 47M666 105C668 76 683 52 701 45M709 44V107M718 45C746 58 752 86 752 106M725 48C751 56 768 80 770 100" fill="none" stroke="#F1AD92" stroke-width=".9" stroke-opacity=".37"/>
-      <ellipse cx="709" cy="102" rx="73" ry="13" fill="#332522" stroke="#D97757" stroke-width="1.2" stroke-opacity=".82"/>
-      <path d="M637 103Q709 126 781 103V108Q709 132 637 108Z" fill="#4C332B" stroke="#C17B61" stroke-opacity=".7" stroke-width=".8"/>
-      <!-- Round observatory window, not a conventional peaked-roof attic. -->
-      <circle cx="707" cy="76" r="18.5" fill="#30221F" stroke="#E69A7E" stroke-width="2"/>
-      <circle cx="707" cy="76" r="14" fill="url(#glass)" class="light"/>
-      <path d="M693 76H721M707 62V90" stroke="#3D2A25" stroke-width="1.3"/>
-      <path d="M697 69Q702 65 708 65" fill="none" stroke="#FFF0E9" stroke-opacity=".54" stroke-width="1.1" stroke-linecap="round"/>
-      <!-- Distinctive small rooftop instrument housing. -->
-      <path d="M699 46V36Q709 30 719 36V46Z" fill="#352A26" stroke="#D97757" stroke-opacity=".73" stroke-width=".75"/>
-      <ellipse cx="709" cy="35.5" rx="11.5" ry="4" fill="#C17B61" stroke="#F5B79E" stroke-opacity=".52" stroke-width=".7"/>
-      <path d="M709 31V23" stroke="#D97757" stroke-width="1.25" stroke-linecap="round"/>
-      <circle cx="709" cy="22" r="2.2" fill="#F9CBB6" class="light"/>
-      <path d="M694 177H724L728 181H690ZM688 182H730L735 186H684Z" fill="#725043" stroke="#D97757" stroke-opacity=".48" stroke-width=".6"/>
-    </g>
-    <!-- Dry woodland foreground and lab entrance, with the river entirely off to the side. -->
+    <path d="M410 177Q540 122 570 124L820 141V226H410Z" fill="#241e1d"/>
+<linearGradient id="pool" x2="0" y2="1"><stop stop-color="#ffbe96"/><stop offset=".27" stop-color="#cb8069"/><stop offset=".53" stop-color="#966760"/><stop offset="1" stop-color="#433638"/></linearGradient>
+<path id="stream" d="M561 122Q530 126 557 130C634 137 539 140 501 148Q468 155 520 162C593 175 462 177 427 193L453 226H619Q554 214 609 195Q652 179 589 164C534 156 529 155 578 148Q634 138 574 131Q542 126 568 122Z" fill="url(#pool)"/>
+<clipPath id="poolclip"><use xlink:href="#stream"/></clipPath>
+<g clip-path="url(#poolclip)">
+<path fill="#352423" opacity=".62" d="M474 145L510 149L504 154L521 152L528 161L490 158ZM552 145L581 147L574 159L587 153L594 175L601 168L612 199L643 170L626 133ZM415 184L499 175L494 190L488 187L483 210L468 202L464 226H410ZM584 198L590 220L570 214L565 226H623Z"/>
+<path d="M554 126l15 1-10 1 21 2-23 1 24 3-14 1 14 2-29 2 22 2-33 3 12 1-30 3 18 2-36 2 30 1-17 2 21 1-15 2 28 2-17 1 35 3-21 2 42 2-38 2 27 2-48 3 37 2-56 3 43 2-52 4 38 1-30 3 47 1-62 4 41 2-16 2 38 2-31 2 44 2-25 2 21 2-52 4 29 2-49 5" fill="#ffbc8d" opacity=".48"/>
+<g class="ripples" stroke="#ffdbaf" fill="none" stroke-linecap="round"><path d="M546 135q12 1 23 0m-53 15q14 2 32 0m-30 4h11m-2 4q21 2 26 0m-6 9q18 3 26 1m-40 12q28 2 36-1m-68 8q18 2 28-1m-12 7q24 3 35-1m-46 14q17 2 32-1m-54 14q44 3 67-1"/><path opacity=".6" d="M584 173q18 3 36 0m-77 12q21 3 48 0m-34 14q14 3 38 0m-73 14q18 2 39 0m-93-16q10 2 24 0"/></g></g>
+<g fill="#261f20" stroke="#c18062" stroke-width=".7"><path d="M475 179l18-11 18 2 12 7-17 3zM580 199l8-6 10-1 8 6-14 2zM493 204l6-4 9 1 6 4zM562 151l6-3 11 3Z"/></g>
+<path d="M482 179q33 6 50-3M572 198q16 6 39 1m-123 5q14 5 32 1" fill="none" stroke="#fbc5a2"/>
+<use xlink:href="#pine" transform="translate(493 173) scale(.71)" fill="#2d2423"/>
+<use xlink:href="#pine" transform="translate(476 175) scale(.46)" fill="#231f1e"/>
+<ellipse class="light" cx="720" cy="137" rx="116" ry="90" fill="url(#lab-halo)" opacity=".5"/>
+<g stroke="#986049" stroke-linejoin="round">
+<ellipse cx="715" cy="181" rx="100" ry="13" fill="#191616" stroke="none"/>
+<path d="M747 83L754 33L771 32L768 91Z" fill="#492f28"/><path d="M750 30l24-2v8l-24 2Z" fill="#2b2020"/>
+<path d="M762 27C773 13 739 24 756 5C731 23 761 17 757 28Z" fill="#d69c81" opacity=".26" stroke="none"/>
+<path d="M636 85Q644 125 634 169Q704 202 792 170Q781 136 790 80Z" fill="#56362c"/>
+<path d="M635 118Q709 133 789 118L793 171Q715 199 633 170Z" fill="#432c26"/>
+<path d="M640 129Q711 147 787 129M640 141Q711 159 787 141M638 154Q711 173 788 154M637 166Q711 185 790 166" fill="none" stroke="#301f1c" stroke-width="2"/>
+<path d="M631 84L635 128Q718 137 791 127L796 82Z" fill="#382420"/>
+<path d="M632 123Q720 130 792 122" stroke="#80503e" fill="none"/>
+<image x="647" y="99" width="132" height="18.4" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAjAAAABOCAMAAAAJmNzFAAAC/VBMVEXvso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso3vso020uITAAAA/nRSTlMAvurp63triwI33q8Ob+htHMPsimaTBCvQ57mMShKGD7/cKj3zDbV4H9aXEcEoMOT+8moWz1T2/Xd8OtVP9S/7SQMJscgZFIEHqB11Cjzt+GPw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"/>
+<path d="M613 87C666 79 682 45 688 29Q695 14 727 14Q709 21 720 30C760 52 758 74 809 83Q783 101 731 94Q685 89 649 96Q627 97 613 87Z" fill="#261c1b"/>
+<path d="M613 87C666 79 682 45 688 29Q695 14 727 14Q709 21 720 30C760 52 758 74 809 83C753 95 719 76 661 89Q629 94 613 87Z" fill="url(#dome)"/>
+<path d="M636 84Q672 80 694 40M667 85Q691 67 696 43M754 84Q742 69 728 51M785 85Q766 80 738 51M673 57Q693 50 710 51M657 72Q687 64 702 66M728 64Q745 64 760 70" fill="none" stroke="#60382b"/>
+<path d="M681 82Q693 76 694 62Q696 54 709 42Q727 52 728 66Q730 76 744 83Z" fill="#3c2823"/>
+<circle cx="711" cy="67" r="14" fill="#241919"/><circle cx="711" cy="67" r="10" fill="url(#glass)" class="light"/>
+<path d="M711 57v20m-10-10h20" stroke="#47281f" stroke-width="2"/>
+<path d="M630 168Q709 193 794 168L796 177Q718 201 629 176Z" fill="#2b211e"/>
+<path d="M689 183V153A23 23 0 0 1 735 153V183Z" fill="#251b1a" stroke-width="3"/>
+<path d="M698 182V154A14 14 0 0 1 726 154V182Z" fill="#573329"/>
+<circle cx="712" cy="154" r="6" fill="url(#glass)"/><circle cx="720" cy="170" r="1.8" fill="#e1a77f"/>
+<g transform="translate(663 151)"><circle r="16" fill="#271c1a"/><circle r="11" fill="url(#glass)" class="light"/><path d="M0-11V11M-11 0H11" stroke="#42261d" stroke-width="3"/></g><g transform="translate(761 151)"><circle r="16" fill="#271c1a"/><circle r="11" fill="url(#glass)" class="light"/><path d="M0-11V11M-11 0H11" stroke="#42261d" stroke-width="3"/></g>
+<path d="M693 181H731L748 198H673Z" fill="#724736"/><path d="M688 185h48m-54 6h60m-68 7h74" stroke="#2a201f" stroke-width="3"/>
+</g>
+<!-- Dry woodland foreground and lab entrance, with the river entirely off to the side. -->
     <path d="M645 188Q673 180 686 189Q704 197 729 190Q765 184 820 199" fill="none" stroke="#95614C" stroke-opacity=".30"/>
     <path d="M402 206L454 189L485 196L494 215L477 226H402ZM778 210L795 196L820 192V226H767Z" fill="#201D1C"/>
     <use href="#pine" xlink:href="#pine" transform="translate(468 224) scale(1.46)" fill="#201C1B" opacity="1"/><use href="#pine" xlink:href="#pine" transform="translate(815 225) scale(1.52)" fill="#211D1B" opacity="1"/>
