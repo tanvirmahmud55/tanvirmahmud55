@@ -15,4 +15,9 @@
 
 ## Contact
 
-[![LinkedIn · @tanvirmahmud55](contact/linkedin.svg)](https://www.linkedin.com/in/tanvirmahmud55/) [![Instagram · @tanvirmahmud55](contact/instagram.svg)](https://www.instagram.com/tanvirmahmud55/) [![Email · tanvir@tamfar.com](contact/email.svg)](mailto:tanvir@tamfar.com)
+[![LinkedIn · @tanvirmahmud55](contact/linkedin.svg)](https://www.linkedin.com/in/tanvirmahmud55/) [![Instagram · @tanvirmahmud55](contact/instagram.svg)](https://www.instagram.com/tanvirmahmud55/)  
+[![Email · tanvir@tamfar.com](contact/email.svg)](mailto:tanvir@tamfar.com) [![Website · tamfar.com](contact/website.svg)](https://tamfar.com/)
+
+## Projects
+
+[![Profile README](projects/profile.svg)](https://github.com/tanvirmahmud55/tanvirmahmud55) [![All repositories](projects/repositories.svg)](https://github.com/tanvirmahmud55?tab=repositories)
