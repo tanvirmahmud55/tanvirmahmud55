@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="86" viewBox="0 0 330 86" role="img" aria-label="Tanvir Mahmud tanvir.tamfar.com">
+<title>Tanvir Mahmud tanvir.tamfar.com</title>
+<defs>
+<linearGradient id="panel" x2=".85" y2="1"><stop stop-color="#1D1B1C"/><stop offset="1" stop-color="#161618"/></linearGradient>
+<linearGradient id="edge" x2=".85" y2="1"><stop stop-color="#52382F"/><stop offset=".43" stop-color="#292628"/><stop offset="1" stop-color="#262628"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="328" height="84" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
+<rect x="16" y="20" width="46" height="46" rx="10" fill="#222225" stroke="#343235"/>
+<g transform="translate(25 29)" stroke="#E69072" stroke-width="1.9" stroke-linecap="round" fill="none"><rect x="2" y="7" width="24" height="18" rx="3"/><path d="M9 7V5q0-2 2-2h6q2 0 2 2v2M2 13q12 6 24 0M14 14v4"/></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="76" y="37" font-size="17" font-weight="600" fill="#F0E7E4">Tanvir Mahmud</text>
+<text x="76" y="58" font-size="15" fill="#D8D3D2">tanvir.tamfar.com</text>
+</g>
+<path d="M299 32l10-10m-9 0h9v9" stroke="#D97757" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
