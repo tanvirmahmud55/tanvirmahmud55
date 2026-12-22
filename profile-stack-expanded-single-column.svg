@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="1143" role="img" aria-label="Tech Stack — current workflow, selected architecture, planned mobile">
-<!-- Existing profile icons plus Simple Icons v16 (Framer, Blender, Unity, shadcn/ui, NestJS, Swagger, Expo, Turborepo, GitHub Actions, TanStack), Spline official website logo embedded as a clipped image. React Native uses the React atom. Tools fill three equal slots per row from left to right. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="1038" role="img" aria-label="Tech Stack — design toolkit, selected architecture, future mobile technologies">
+<!-- Existing profile icons plus Simple Icons v16 brand marks, Spline official website logo, and React atom for React Native. Tools fill three equal slots per row from left to right. -->
 <defs>
 <linearGradient id="panel" x1="0" y1="0" x2="0.85" y2="1">
 <stop stop-color="#1D1B1C"/>
@@ -137,63 +137,61 @@
 </defs>
 <style>.panel{width:calc(100% - 2px);height:calc(100% - 2px)}.label-split{display:none}@media(max-width:340px){.label-long{display:none}.label-split{display:inline}}</style>
 <g font-family="Segoe UI,Arial,sans-serif">
-<svg x="0" y="0" width="100%" height="239">
+<svg x="0" y="0" width="100%" height="218">
 <rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
 <rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
 <text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Design &amp; AI</text>
-<text x="28" y="49" font-size="14" fill="#BDB7B5">Current design toolkit</text>
-<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#figma" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Figma</text>
 </svg>
-<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<svg x="50%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#framer" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Framer</text>
 </svg>
-<svg x="83.33333333333333%" y="64" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#blender" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Blender</text>
 </svg>
-<svg x="16.666666666666668%" y="148" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="127" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#spline" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Spline</text>
 </svg>
-<svg x="50%" y="148" width="1" height="1" overflow="visible">
+<svg x="50%" y="127" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#unity" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Unity</text>
 </svg>
-<svg x="83.33333333333333%" y="148" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="127" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#claude" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Claude</text>
 </svg>
 </svg>
-<svg x="0" y="247" width="100%" height="239">
+<svg x="0" y="226" width="100%" height="218">
 <rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
 <rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
 <text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Frontend</text>
-<text x="28" y="49" font-size="14" fill="#BDB7B5">Selected architecture</text>
-<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#typescript" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">TypeScript</text>
 </svg>
-<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<svg x="50%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#react" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">React</text>
 </svg>
-<svg x="83.33333333333333%" y="64" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#next" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Next.js</text>
 </svg>
-<svg x="16.666666666666668%" y="148" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="127" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#tailwind" x="-14" y="7" width="28" height="28"/>
 <text class="label-long" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Tailwind CSS</text>
@@ -202,12 +200,12 @@
 <tspan x="0" dy="14">CSS</tspan>
 </text>
 </svg>
-<svg x="50%" y="148" width="1" height="1" overflow="visible">
+<svg x="50%" y="127" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#shadcn" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">shadcn/ui</text>
 </svg>
-<svg x="83.33333333333333%" y="148" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="127" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#tanstack" x="-14" y="7" width="28" height="28"/>
 <text class="label-long" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">TanStack Query</text>
@@ -217,48 +215,46 @@
 </text>
 </svg>
 </svg>
-<svg x="0" y="494" width="100%" height="239">
+<svg x="0" y="452" width="100%" height="218">
 <rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
 <rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
 <text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Backend &amp; Data</text>
-<text x="28" y="49" font-size="14" fill="#BDB7B5">Selected architecture</text>
-<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#node" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Node.js</text>
 </svg>
-<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<svg x="50%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#nest" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">NestJS</text>
 </svg>
-<svg x="83.33333333333333%" y="64" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#postgres" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">PostgreSQL</text>
 </svg>
-<svg x="16.666666666666668%" y="148" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="127" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#supabase" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Supabase</text>
 </svg>
-<svg x="50%" y="148" width="1" height="1" overflow="visible">
+<svg x="50%" y="127" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#prisma" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Prisma</text>
 </svg>
-<svg x="83.33333333333333%" y="148" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="127" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#swagger" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Swagger</text>
 </svg>
 </svg>
-<svg x="0" y="741" width="100%" height="155">
+<svg x="0" y="678" width="100%" height="134">
 <rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
 <rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
 <text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Mobile Development</text>
-<text x="28" y="49" font-size="14" fill="#BDB7B5">Future app architecture</text>
-<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#react" x="-14" y="7" width="28" height="28"/>
 <text class="label-long" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">React Native</text>
@@ -267,43 +263,42 @@
 <tspan x="0" dy="14">Native</tspan>
 </text>
 </svg>
-<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<svg x="50%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#expo" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Expo</text>
 </svg>
 </svg>
-<svg x="0" y="904" width="100%" height="239">
+<svg x="0" y="820" width="100%" height="218">
 <rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
 <rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
 <text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Development &amp; Workflow</text>
-<text x="28" y="49" font-size="14" fill="#BDB7B5">Workflow &amp; selected tooling</text>
-<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#vscode" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">VS Code</text>
 </svg>
-<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<svg x="50%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#git" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Git</text>
 </svg>
-<svg x="83.33333333333333%" y="64" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#github" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">GitHub</text>
 </svg>
-<svg x="16.666666666666668%" y="148" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="127" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#turbo" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Turborepo</text>
 </svg>
-<svg x="50%" y="148" width="1" height="1" overflow="visible">
+<svg x="50%" y="127" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#vercel" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Vercel</text>
 </svg>
-<svg x="83.33333333333333%" y="148" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="127" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#actions" x="-14" y="7" width="28" height="28"/>
 <text class="label-long" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">GitHub Actions</text>
