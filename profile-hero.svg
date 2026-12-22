@@ -1,136 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="226" viewBox="0 0 820 226" role="img" aria-labelledby="title description">
-  <title id="title">Tanvir Mahmud — Product Designer &amp; Builder</title>
-  <desc id="description">A dark terracotta-toned animated hero with abstract orbital geometry.</desc>
-  <defs>
-    <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#201b1a"/>
-      <stop offset=".53" stop-color="#151719"/>
-      <stop offset="1" stop-color="#201916"/>
-    </linearGradient>
-    <radialGradient id="ambient" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#D97757" stop-opacity=".28"/>
-      <stop offset=".55" stop-color="#D97757" stop-opacity=".1"/>
-      <stop offset="1" stop-color="#D97757" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="orbit" x1="0" y1="1" x2="1" y2="0">
-      <stop offset="0" stop-color="#D97757" stop-opacity=".03"/>
-      <stop offset=".45" stop-color="#D97757" stop-opacity=".85"/>
-      <stop offset="1" stop-color="#f5c6b4" stop-opacity=".6"/>
-    </linearGradient>
-    <radialGradient id="orb" cx=".34" cy=".23" r=".83">
-      <stop offset="0" stop-color="#f9b59b"/>
-      <stop offset=".33" stop-color="#D97757"/>
-      <stop offset=".65" stop-color="#8b4937"/>
-      <stop offset="1" stop-color="#35241f"/>
-    </radialGradient>
-    <linearGradient id="name-shimmer" x1="0" x2="1" y1="1" y2="0">
-      <stop offset="0" stop-color="#ffdbc9" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#ffdbc9" stop-opacity=".95"/>
-      <stop offset="1" stop-color="#ffdbc9" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="rule" x1="0" x2="1" y1="0" y2="0">
-      <stop offset="0" stop-color="#D97757"/>
-      <stop offset="1" stop-color="#D97757" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M24 0H0V24" fill="none" stroke="#bb927e" stroke-opacity=".09" stroke-width=".7"/>
-    </pattern>
-    <radialGradient id="grid-mask-fill" cx=".82" cy=".5" r=".53">
-      <stop offset="0" stop-color="#fff"/>
-      <stop offset="1" stop-color="#000"/>
-    </radialGradient>
-    <mask id="grid-mask" x="0" y="0" width="820" height="226" maskUnits="userSpaceOnUse">
-      <rect width="820" height="226" fill="url(#grid-mask-fill)"/>
-    </mask>
-    <clipPath id="frame"><rect x=".5" y=".5" width="819" height="225" rx="17"/></clipPath>
-    <clipPath id="name-mask">
-      <text x="40" y="109" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="55" font-weight="700" letter-spacing="-1.7">Tanvir Mahmud</text>
-    </clipPath>
-  </defs>
-  <style>
-    .identity { animation: arrive .9s cubic-bezier(.2,.9,.3,1) both; }
-    .role { animation: arrive .9s cubic-bezier(.2,.9,.3,1) .16s both; }
-    .shine { animation: gleam 7s ease-in-out 1.3s infinite; }
-    .glow { animation: breathe 8s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
-    .orbital { animation: drift 9s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
-    .outer-orbit { animation: rotate 18s linear infinite; transform-box: fill-box; transform-origin: center; }
-    .signal { animation: pulse 4.2s ease-in-out infinite; }
-    @keyframes arrive {
-      from {opacity:0; transform:translateY(6px);}
-      to {opacity:1; transform:translateY(0);}
-    }
-    @keyframes gleam {
-      0%,18% { transform: translateX(-190px); }
-      58%,100% { transform: translateX(550px); }
-    }
-    @keyframes breathe {
-      from {opacity:.65;transform:scale(.96);}
-      to {opacity:1;transform:scale(1.12);}
-    }
-    @keyframes drift {
-      from {transform:rotate(-7deg) translateY(-2px);}
-      to {transform:rotate(6deg) translateY(3px);}
-    }
-    @keyframes rotate {
-      from {transform:rotate(0deg);}
-      to {transform:rotate(360deg);}
-    }
-    @keyframes pulse {
-      0%,100% {opacity:.6;}
-      50% {opacity:1;}
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .identity,.role,.shine,.glow,.orbital,.outer-orbit,.signal {animation:none!important;}
-      .shine {display:none;}
-    }
-  </style>
-  <g clip-path="url(#frame)">
-    <rect width="820" height="226" fill="url(#surface)"/>
-    <rect width="820" height="226" fill="url(#grid)" mask="url(#grid-mask)"/>
-    <ellipse class="glow" cx="650" cy="116" rx="238" ry="198" fill="url(#ambient)"/>
-    <g opacity=".4" fill="none" stroke="#D97757" stroke-width=".7">
-      <circle cx="661" cy="113" r="158" stroke-opacity=".10"/>
-      <circle cx="661" cy="113" r="130" stroke-opacity=".13"/>
-      <path d="M470 113H820M661 0V226" stroke-opacity=".13"/>
-      <path d="M565 0 751 226M751 0 565 226" stroke-opacity=".07"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="820" height="226" viewBox="0 0 820 226" role="img" aria-labelledby="title description">
+<title id="title">Tanvir Mahmud — Product Designer &amp; Builder</title>
+<desc id="description">A cinematic terracotta forest and winding river at dusk, with a warmly lit modern laboratory marked TAMFAR. The name and landscape animate gently.</desc>
+<defs>
+  <linearGradient id="surface" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#201b1a"/><stop offset=".53" stop-color="#151719"/><stop offset="1" stop-color="#201916"/></linearGradient>
+  <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#221B1B"/><stop offset=".55" stop-color="#5A352B"/><stop offset="1" stop-color="#D97757" stop-opacity=".3"/></linearGradient>
+  <radialGradient id="sky-halo"><stop stop-color="#D97757" stop-opacity=".7"/><stop offset=".45" stop-color="#D97757" stop-opacity=".20"/><stop offset="1" stop-color="#D97757" stop-opacity="0"/></radialGradient>
+  <linearGradient id="sun" x1=".2" y1="0" x2=".7" y2="1"><stop stop-color="#F2B79E"/><stop offset="1" stop-color="#D97757"/></linearGradient>
+  <linearGradient id="mist" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#D97757" stop-opacity="0"/><stop offset=".52" stop-color="#F5C1AF" stop-opacity=".24"/><stop offset="1" stop-color="#D97757" stop-opacity="0"/></linearGradient>
+  <linearGradient id="river" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#E79678" stop-opacity=".82"/><stop offset=".37" stop-color="#9F5C49"/><stop offset="1" stop-color="#4F3029"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#F6C3AC"/><stop offset=".52" stop-color="#C7785C"/><stop offset="1" stop-color="#56372E"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2=".7"><stop stop-color="#4C342D"/><stop offset="1" stop-color="#211E1D"/></linearGradient>
+  <radialGradient id="lab-halo"><stop stop-color="#D97757" stop-opacity=".4"/><stop offset=".55" stop-color="#D97757" stop-opacity=".13"/><stop offset="1" stop-color="#D97757" stop-opacity="0"/></radialGradient>
+  <linearGradient id="rule" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#D97757"/><stop offset="1" stop-color="#D97757" stop-opacity="0"/></linearGradient>
+  <linearGradient id="name-shimmer" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#ffdbc9" stop-opacity="0"/><stop offset=".5" stop-color="#ffdbc9" stop-opacity=".72"/><stop offset="1" stop-color="#ffdbc9" stop-opacity="0"/></linearGradient>
+  <linearGradient id="scene-fade" x1="0" x2="1" y1="0" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#000"/><stop offset=".23" stop-color="#000"/><stop offset=".61" stop-color="#FFF"/><stop offset="1" stop-color="#FFF"/></linearGradient>
+  <mask id="scene-mask" maskUnits="userSpaceOnUse" x="402" y="0" width="418" height="226"><rect x="402" y="0" width="418" height="226" fill="url(#scene-fade)"/></mask>
+  <clipPath id="frame"><rect x=".5" y=".5" width="819" height="225" rx="17"/></clipPath>
+  <clipPath id="name-mask"><text x="40" y="109" font-family="Georgia, Cambria, Times New Roman, serif" font-size="53" font-weight="700" letter-spacing="-1.6">Tanvir Mahmud</text></clipPath>
+  <g id="pine"><path d="M0-65L-5-45L-3-46L-11-34L-5-36L-16-22L-8-25L-20-10L-7-13L-1-18L-1 0H2V-18L9-13L21-10L11-25L17-22L7-36L12-34L5-46L6-45Z"/></g>
+  <path id="river-shape" d="M633 136C618 147 590 152 589 164C587 176 654 180 663 189C672 201 630 208 579 226H738C760 210 715 192 677 182C643 173 619 166 622 160C626 153 647 146 653 136Z"/>
+  <clipPath id="waterclip"><use href="#river-shape" xlink:href="#river-shape"/></clipPath>
+</defs>
+<style>
+  .identity{animation:arrive .9s cubic-bezier(.2,.9,.3,1) both}
+  .role{animation:arrive .9s cubic-bezier(.2,.9,.3,1) .16s both}
+  .shine{animation:gleam 8s ease-in-out 1.5s infinite}
+  .mist1{animation:fog 12s ease-in-out infinite alternate}
+  .mist2{animation:fog 17s ease-in-out 2s infinite alternate-reverse}
+  .light{animation:breathing 7s ease-in-out infinite alternate}
+  .ripples{animation:water 9s ease-in-out infinite alternate}
+  @keyframes arrive{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes gleam{0%,22%{transform:translateX(-190px)}65%,100%{transform:translateX(550px)}}
+  @keyframes fog{from{transform:translateX(-10px);opacity:.58}to{transform:translateX(14px);opacity:1}}
+  @keyframes breathing{from{opacity:.65}to{opacity:1}}
+  @keyframes water{from{transform:translateX(-8px);opacity:.5}to{transform:translateX(8px);opacity:.9}}
+  @media(prefers-reduced-motion:reduce){.identity,.role,.shine,.mist1,.mist2,.light,.ripples{animation:none!important}.shine{display:none}}
+</style>
+<g clip-path="url(#frame)">
+  <rect width="820" height="226" fill="url(#surface)"/>
+  <g mask="url(#scene-mask)">
+    <rect x="402" width="418" height="226" fill="url(#sky)"/>
+    <ellipse cx="697" cy="63" rx="141" ry="113" fill="url(#sky-halo)"/>
+    <circle cx="696" cy="55" r="30" fill="url(#sun)" opacity=".87"/>
+    <g fill="#F6CBB9" opacity=".62"><circle cx="580" cy="27" r=".9"/><circle cx="747" cy="20" r=".8"/><circle cx="780" cy="49" r=".8"/><circle cx="624" cy="39" r=".7"/></g>
+    <path d="M409 119L452 99L478 103L524 65L553 82L576 73L609 103L641 87L665 99L695 79L726 102L752 86L790 106L820 88V161H409Z" fill="#755044" opacity=".57"/>
+    <path d="M415 132L461 111L490 115L534 92L566 120L604 96L648 116L686 100L723 117L764 103L820 127V160H415Z" fill="#4C3831"/>
+    <path d="M487 111L534 92L556 104M604 96L648 116M686 100L723 117M764 103L803 120" stroke="#D97757" stroke-opacity=".24" fill="none" stroke-width=".8"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(476 127) scale(0.55)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(491 123) scale(0.67)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(508 125) scale(0.52)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(522 114) scale(0.71)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(536 128) scale(0.53)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(550 122) scale(0.68)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(563 121) scale(0.56)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(576 132) scale(0.64)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(589 125) scale(0.61)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(602 123) scale(0.69)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(617 129) scale(0.42)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(629 123) scale(0.53)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(643 127) scale(0.38)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(657 122) scale(0.5)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(671 133) scale(0.39)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(689 126) scale(0.47)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(702 129) scale(0.4)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(718 123) scale(0.57)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(733 124) scale(0.5)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(749 128) scale(0.56)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(765 122) scale(0.72)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(779 127) scale(0.59)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(793 120) scale(0.81)" fill="#715045" opacity="0.8"/>
+<use href="#pine" xlink:href="#pine" transform="translate(810 126) scale(0.73)" fill="#715045" opacity="0.8"/>
+    <path d="M433 124C501 112 574 124 627 119C697 113 757 126 820 115V146C753 138 691 143 630 136C564 130 514 144 433 139Z" fill="url(#mist)" class="mist1"/>
+    <path d="M402 155C468 145 534 132 592 141C635 148 668 132 711 138C751 144 782 139 820 146V226H402Z" fill="#302621"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(473 151) scale(1.04)" fill="#3D2C27" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(491 149) scale(0.9)" fill="#3D2C27" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(514 146) scale(0.77)" fill="#3D2C27" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(533 154) scale(1.09)" fill="#3D2C27" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(551 151) scale(0.83)" fill="#3D2C27" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(574 149) scale(0.82)" fill="#3D2C27" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(588 153) scale(0.72)" fill="#3D2C27" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(780 154) scale(0.89)" fill="#3D2C27" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(799 150) scale(1.17)" fill="#3D2C27" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(816 153) scale(0.97)" fill="#3D2C27" opacity="1"/>
+    <path d="M425 151C493 145 540 163 609 153C658 145 743 145 820 153V165C744 168 666 157 609 167C547 178 485 163 425 166Z" fill="url(#mist)" opacity=".68" class="mist2"/>
+    <path d="M402 170C468 167 537 149 594 161L622 170L653 189L585 226H402Z" fill="#25221F"/>
+    <use href="#river-shape" xlink:href="#river-shape" fill="url(#river)" stroke="#D97757" stroke-opacity=".27" stroke-width=".8"/>
+    <g clip-path="url(#waterclip)" fill="none" stroke="#F7B99E" stroke-linecap="round" class="ripples">
+      <path d="M610 148H644M594 161H627M606 168H650M620 175H650M648 183H690M668 192H711M658 201H718M633 210H736M609 221H711" stroke-opacity=".43" stroke-width="1"/>
+      <path d="M600 163h11M633 174h14M663 185h18M678 198h26M645 216h59" stroke-opacity=".34" stroke-width="1.1"/>
     </g>
-    <g transform="translate(659 113)">
-      <g class="outer-orbit">
-        <circle r="106" fill="none" stroke="#D97757" stroke-opacity=".26" stroke-width="1" stroke-dasharray="100 22 22 12 52 18"/>
-        <circle cx="-1" cy="-106" r="2.8" fill="#efd9d0" fill-opacity=".9"/>
-      </g>
-      <g class="orbital">
-        <g transform="rotate(-35)">
-          <ellipse rx="142" ry="46" fill="none" stroke="url(#orbit)" stroke-width="1.6"/>
-          <ellipse rx="111" ry="69" fill="none" stroke="#D97757" stroke-opacity=".48" stroke-width=".8"/>
-          <circle cx="138" cy="10" r="4" fill="#f6c6b5" class="signal"/>
-          <circle cx="-97" cy="-31" r="2.2" fill="#D97757"/>
-        </g>
-        <g transform="rotate(39)">
-          <ellipse rx="117" ry="38" fill="none" stroke="url(#orbit)" stroke-width="1.3"/>
-          <ellipse rx="94" ry="77" fill="none" stroke="#D97757" stroke-opacity=".23" stroke-width="1"/>
-          <circle cx="-112" cy="-1" r="2.6" fill="#D97757" class="signal"/>
-        </g>
-      </g>
-      <circle r="50" fill="url(#orb)" stroke="#ecc0ae" stroke-opacity=".49" stroke-width="1"/>
-      <g fill="none" stroke="#f7d2c1" stroke-opacity=".18" stroke-width=".9">
-        <ellipse rx="34" ry="50" transform="rotate(-32)"/>
-        <ellipse rx="16" ry="50" transform="rotate(27)"/>
-        <ellipse rx="49" ry="18" transform="rotate(-18)"/>
-        <path d="M-46 -16Q0 5 47 -16M-46 16Q0 38 46 15"/>
-      </g>
-      <path d="M-49 -5C-23 12 25 16 49 -1" fill="none" stroke="#ffcfbc" stroke-opacity=".42" stroke-width="1"/>
-      <circle cx="24" cy="-39" r="2.1" fill="#ffdfd0" opacity=".85"/>
+    <path d="M653 140C686 134 721 145 761 142L820 146V226H738C760 211 715 192 677 182C642 174 619 165 622 160Z" fill="#28221F"/>
+    <path d="M653 141C627 151 620 155 622 160C620 168 651 174 677 182C715 192 760 210 738 226" fill="none" stroke="#A65F4B" stroke-opacity=".59" stroke-width="1.05"/>
+    <ellipse class="light" cx="696" cy="141" rx="112" ry="68" fill="url(#lab-halo)"/>
+    <!-- Architectural retreat: broad gabled laboratory with warm glazing and an illuminated wordmark -->
+    <g>
+      <path d="M590 163L748 154L805 168L649 182Z" fill="#181817" opacity=".62"/>
+      <path d="M595 161L785 156L800 166L606 174Z" fill="#765144"/>
+      <path d="M606 169L800 163V170L606 177L594 170Z" fill="#352A25"/>
+      <path d="M610 109L668 69L727 109V163H610Z" fill="url(#panel)" stroke="#B26B54" stroke-width=".8" stroke-opacity=".7"/>
+      <path d="M727 109L788 113V160L727 163Z" fill="#2E2724" stroke="#8B5140" stroke-width=".8"/>
+      <path d="M668 69L709 65L768 104L727 109Z" fill="#332621" stroke="#C37D64" stroke-opacity=".54" stroke-width=".9"/>
+      <path d="M663 66L708 61L773 103L767 107L727 112L667 73L607 116L600 111Z" fill="#211F1D" stroke="#D97757" stroke-opacity=".82" stroke-width="1.05" stroke-linejoin="round"/>
+      <path d="M668 75L719 108H617Z" fill="#AA604B" opacity=".78"/>
+      <path d="M668 79L708 105H628Z" fill="url(#glass)" opacity=".8"/>
+      <path d="M668 79V105M646 93V105M689 93V105M628 105H708" stroke="#352925" stroke-width="2"/>
+      <path d="M733 103L781 105L793 115L727 112Z" fill="#251F1E" stroke="#B76C54" stroke-opacity=".64" stroke-width=".9"/>
+      <rect x="615" y="109" width="108" height="28" rx="1.5" fill="#201C1C"/>
+      <path d="M619 112H719" stroke="#D97757" stroke-opacity=".6" stroke-width=".8"/>
+      <text x="669" y="129" font-family="Arial, Helvetica, sans-serif" font-size="17.5" font-weight="700" letter-spacing="1.55" text-anchor="middle" fill="#FBE1D4">TAMFAR</text>
+      <path d="M614 138H722V159H614Z" fill="#342824"/>
+      <rect x="619" y="141" width="29" height="15" fill="url(#glass)" class="light"/>
+      <rect x="652" y="141" width="29" height="15" fill="url(#glass)" class="light"/>
+      <rect x="686" y="141" width="30" height="18" fill="#B26C54"/>
+      <path d="M634 141V156M619 150H648M666 141V156M652 150H681M701 141V159" stroke="#302520" stroke-width="1.4"/>
+      <path d="M733 118L781 121V153L733 155Z" fill="url(#glass)" opacity=".76" class="light"/>
+      <path d="M746 119V155M759 120V154M772 120V153M733 137L781 138" fill="none" stroke="#352823" stroke-width="1.5"/>
+      <path d="M736 148L778 147" stroke="#F6C4AE" stroke-opacity=".43" stroke-width=".7"/>
+      <path d="M726 113V163M610 112V162M789 114V159" fill="none" stroke="#C58269" stroke-opacity=".71" stroke-width="1.35"/>
+      <path d="M716 166H746L742 168H713L710 171H740" fill="none" stroke="#D97757" stroke-opacity=".59" stroke-width="1"/>
+      <circle cx="709" cy="150" r=".85" fill="#FFE2D2"/>
     </g>
-    <path d="M40 52h58" stroke="url(#rule)" stroke-width="2.2" stroke-linecap="round"/>
-    <g class="identity">
-      <text x="40" y="109" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="55" font-weight="700" letter-spacing="-1.7" fill="#F9F5F2">Tanvir Mahmud</text>
-      <g clip-path="url(#name-mask)">
-        <rect class="shine" x="-160" y="57" width="150" height="67" fill="url(#name-shimmer)"/>
-      </g>
-    </g>
-    <text class="role" x="42" y="151" font-family="Segoe UI, Arial, Helvetica, sans-serif" font-size="26" font-weight="600" fill="#eeae97">Product Designer &amp; Builder</text>
-    <path d="M40 178h367" stroke="url(#rule)" stroke-width=".8" opacity=".55"/>
+    <path d="M575 197C595 193 601 191 618 194L606 200L568 209M752 193Q778 189 820 201" stroke="#8A5444" stroke-opacity=".28" fill="none"/>
+    <path d="M403 205L460 187L499 192L524 180L554 189L582 183L600 191L579 209L560 226H403ZM753 226L781 195L820 187V226Z" fill="#1D1C1B"/>
+    <use href="#pine" xlink:href="#pine" transform="translate(475 209) scale(1.64)" fill="#201C1B" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(502 211) scale(1.19)" fill="#201C1B" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(524 200) scale(0.98)" fill="#201C1B" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(786 220) scale(1.05)" fill="#201C1B" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(810 220) scale(1.65)" fill="#201C1B" opacity="1"/>
+<use href="#pine" xlink:href="#pine" transform="translate(831 218) scale(1.39)" fill="#201C1B" opacity="1"/>
+    <g fill="#A16A57" opacity=".38"><path d="M542 214l7-2 7 1-4 3zM769 208l6-2 6 2-5 2zM565 201l5-1 5 2-8 1z"/><circle cx="754" cy="181" r="1.2"/></g>
   </g>
-  <rect x=".5" y=".5" width="819" height="225" rx="17" fill="none" stroke="#D97757" stroke-opacity=".31"/>
+  <path d="M40 52h58" stroke="url(#rule)" stroke-width="2.2" stroke-linecap="round"/>
+  <g class="identity">
+    <text x="40" y="109" font-family="Georgia, Cambria, Times New Roman, serif" font-size="53" font-weight="700" letter-spacing="-1.6" fill="#F9F5F2">Tanvir Mahmud</text>
+    <g clip-path="url(#name-mask)"><rect class="shine" x="-160" y="56" width="150" height="68" fill="url(#name-shimmer)"/></g>
+  </g>
+  <text class="role" x="42" y="151" font-family="Trebuchet MS, Arial, sans-serif" font-size="25" font-weight="500" letter-spacing=".1" fill="#eeae97">Product Designer &amp; Builder</text>
+  <path d="M40 178h367" stroke="url(#rule)" stroke-width=".8" opacity=".55"/>
+</g>
+<rect x=".5" y=".5" width="819" height="225" rx="17" fill="none" stroke="#D97757" stroke-opacity=".31"/>
 </svg>
