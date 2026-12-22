@@ -98,7 +98,7 @@
 <g class="surfaceWater fine" opacity=".34"><use xlink:href="#glints" y="118"/><use xlink:href="#glints" y="234"/></g>
 <g class="distant" opacity=".17" transform="matrix(.8 0 0 .55 110 58)"><g class="crosswave"><use xlink:href="#glints" y="0"/><use xlink:href="#glints" y="116"/><use xlink:href="#glints" y="232"/></g></g>
 </g>
-<g fill="#261C1B" stroke="#D97757" stroke-width=".7"><path d="M475 179l18-11 18 2 12 7-17 3zM580 199l8-6 10-1 8 6-14 2zM493 204l6-4 9 1 6 4zM562 151l6-3 11 3Z"/></g>
+<g fill="#261C1B" stroke="none"><path d="M475 179l18-11 18 2 12 7-17 3zM580 199l8-6 10-1 8 6-14 2zM493 204l6-4 9 1 6 4zM562 151l6-3 11 3Z"/></g>
 <path d="M482 179q33 6 50-3M572 198q16 6 39 1m-123 5q14 5 32 1" fill="none" stroke="#DF8E74" stroke-opacity=".55"/>
 </g>
 <g fill="#251B1B"><use xlink:href="#grove" transform="translate(609 175) scale(0.43 0.64)"/><use xlink:href="#grove" transform="translate(620 184) scale(0.32 0.49)"/><use xlink:href="#fan" transform="translate(598 183) scale(0.32 0.31)"/></g>
