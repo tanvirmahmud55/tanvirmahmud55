@@ -11,6 +11,7 @@
 @media(prefers-reduced-motion:reduce){.group{animation:none}}
 </style>
 
+
 <symbol id="figma" viewBox="0 0 24 24">
 <path fill="#F24E1E" d="M8 0h4v8H8a4 4 0 1 1 0-8Z"/>
 <path fill="#FF7262" d="M12 0h4a4 4 0 1 1 0 8h-4Z"/>
@@ -24,12 +25,12 @@
 <rect width="402" height="134" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
 <rect x="16" y="16" width="3" height="17" rx="1.5" fill="#D97757"/>
 <text x="28" y="29" font-size="15.2" font-family="Segoe UI,Arial,sans-serif" font-weight="600" fill="#F0E7E4">Design &amp; AI</text>
-<g><rect x="128.00" y="46" width="46" height="46" rx="10" fill="#222225" stroke="#343235" stroke-width="0.8"/>
-<use xlink:href="#figma" href="#figma" x="136.50" y="54.5" width="29" height="29"/>
-<text x="151.00" y="113" font-family="Segoe UI,Arial,sans-serif" font-size="13.4" font-weight="500" text-anchor="middle" fill="#D8D3D2">Figma</text></g>
-<g><rect x="228.00" y="46" width="46" height="46" rx="10" fill="#222225" stroke="#343235" stroke-width="0.8"/>
-<use xlink:href="#claude" href="#claude" x="236.50" y="54.5" width="29" height="29"/>
-<text x="251.00" y="113" font-family="Segoe UI,Arial,sans-serif" font-size="13.4" font-weight="500" text-anchor="middle" fill="#D8D3D2">Claude</text></g>
+<g><rect x="40.75" y="46" width="46" height="46" rx="10" fill="#222225" stroke="#343235" stroke-width="0.8"/>
+<use xlink:href="#figma" href="#figma" x="49.25" y="54.5" width="29" height="29"/>
+<text x="63.75" y="113" font-family="Segoe UI,Arial,sans-serif" font-size="13.4" font-weight="500" text-anchor="middle" fill="#D8D3D2">Figma</text></g>
+<g><rect x="132.25" y="46" width="46" height="46" rx="10" fill="#222225" stroke="#343235" stroke-width="0.8"/>
+<use xlink:href="#claude" href="#claude" x="140.75" y="54.5" width="29" height="29"/>
+<text x="155.25" y="113" font-family="Segoe UI,Arial,sans-serif" font-size="13.4" font-weight="500" text-anchor="middle" fill="#D8D3D2">Claude</text></g>
 </g></g>
 <g class="group g2"><g transform="translate(417,1)">
 <rect width="402" height="134" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
