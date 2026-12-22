@@ -55,7 +55,7 @@
 </g>
 </g>
 </defs>
-<style>.piece{display:none}.piece:target{display:inline}.surface{height:198px}.leading{x:1px;width:calc(100% + 18px)}.middle{x:-18px;width:calc(100% + 36px)}.trailing{x:-18px;width:calc(100% + 17px)}.bottom{y:-107px}@media(max-width:100px){.c-mark{x:7px}.c-title{x:17px}}</style>
+<style>.piece{display:none}.piece:target{display:inline}.surface{height:198px}.leading{x:1px;width:calc(100% + 18px)}.middle{x:-18px;width:calc(100% + 36px)}.trailing{x:-18px;width:calc(100% + 17px)}.bottom{y:-107px}@media(max-width:100px){.c-mark{x:4px}.c-title{x:12px}}</style>
 <g class="piece" id="three-0">
 <rect class="surface leading" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
 <rect class="c-mark" x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
