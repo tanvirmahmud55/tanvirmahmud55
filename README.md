@@ -14,8 +14,10 @@
 
 <picture>
   <source media="(max-width: 449px)" srcset="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/refs/heads/main/profile-stack-compact.svg">
-  <source media="(max-width: 1215px)" srcset="https://github.com/tanvirmahmud55/tanvirmahmud55/raw/refs/heads/main/profile-stack-mobile.svg">
-  <img src="https://github.com/tanvirmahmud55/tanvirmahmud55/raw/refs/heads/main/profile-stack.svg" alt="Design and AI: Figma, Claude. Frontend: TypeScript, React, Next.js, Tailwind CSS. Backend and data: Node.js, PostgreSQL, Supabase, Prisma. Workflow: VS Code, Git, GitHub, Vercel.">
+  <source media="(min-width: 1024px) and (max-width: 1215.99px)" srcset="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/refs/heads/main/profile-stack-two-column.svg">
+  <source media="(min-width: 625px) and (max-width: 767.99px), (min-width: 960px) and (max-width: 1023.99px)" srcset="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/refs/heads/main/profile-stack-laptop.svg">
+  <source media="(max-width: 1023.99px)" srcset="https://github.com/tanvirmahmud55/tanvirmahmud55/raw/refs/heads/main/profile-stack-mobile.svg">
+  <img width="100%" src="https://github.com/tanvirmahmud55/tanvirmahmud55/raw/refs/heads/main/profile-stack.svg" alt="Design and AI: Figma, Claude. Frontend: TypeScript, React, Next.js, Tailwind CSS. Backend and data: Node.js, PostgreSQL, Supabase, Prisma. Workflow: VS Code, Git, GitHub, Vercel.">
 </picture>
 
 ## Contact
