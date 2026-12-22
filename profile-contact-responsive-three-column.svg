@@ -55,11 +55,12 @@
 </g>
 </g>
 </defs>
-<style>.piece{display:none}.piece:target{display:inline}.surface{height:198px}.leading{x:1px;width:calc(100% + 18px)}.middle{x:-18px;width:calc(100% + 36px)}.trailing{x:-18px;width:calc(100% + 17px)}.bottom{y:-107px}@media(max-width:100px){.c-mark{x:4px}.c-title{x:12px}}</style>
+<style>.piece{display:none}.piece:target{display:inline}.surface{height:198px}.leading{x:1px;width:calc(100% + 18px)}.middle{x:-18px;width:calc(100% + 36px)}.trailing{x:-18px;width:calc(100% + 17px)}.bottom{y:-107px}.c-title-compact{display:none}@media(max-width:100px){.c-mark{x:7px}.c-title{display:none}.c-title-compact{display:inline}}</style>
 <g class="piece" id="three-0">
 <rect class="surface leading" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
 <rect class="c-mark" x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
 <text class="c-title" x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Contact</text>
+<text class="c-title-compact" x="17" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Contact</text>
 <svg x="50%" y="43" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#icon1" x="-14" y="7"/>
