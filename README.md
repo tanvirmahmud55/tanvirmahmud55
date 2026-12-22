@@ -9,8 +9,8 @@
 ## Tech Stack
 
 <picture>
-  <source media="(min-width: 1024px)" srcset="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/f1020fb6b3e9734e8da0c9689d8332e8ace0a4f1/profile-stack-expanded-two-column.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/15e31c4ab0b885c2afda774809c938f6934d2e79/profile-stack-expanded-single-column.svg" alt="Design &amp; AI (Current design toolkit): Figma, Framer, Blender, Spline, Unity, Claude. Frontend (Selected architecture): TypeScript, React, Next.js, Tailwind CSS, shadcn/ui, TanStack Query. Backend &amp; Data (Selected architecture): Node.js, NestJS, PostgreSQL, Supabase, Prisma, Swagger. Mobile Development (Selected app architecture; future implementation): React Native, Expo. Development &amp; Workflow (Workflow &amp; selected tooling): VS Code, Git, GitHub, Turborepo, Vercel, GitHub Actions.">
+  <source media="(min-width: 1024px)" srcset="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/1b1c68cd05d12a27e60940eb45908477c18c5192/profile-stack-expanded-two-column.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/5429e490d20919ace78e07b8df3249dfdb7d59a2/profile-stack-expanded-single-column.svg" alt="Design &amp; AI (Current design toolkit): Figma, Framer, Blender, Spline, Unity, Claude. Frontend (Selected architecture): TypeScript, React, Next.js, Tailwind CSS, shadcn/ui, TanStack Query. Backend &amp; Data (Selected architecture): Node.js, NestJS, PostgreSQL, Supabase, Prisma, Swagger. Mobile Development (Selected app architecture; future implementation): React Native, Expo. Development &amp; Workflow (Workflow &amp; selected tooling): VS Code, Git, GitHub, Turborepo, Vercel, GitHub Actions.">
 </picture>
 
 ## Portfolio & Contact
