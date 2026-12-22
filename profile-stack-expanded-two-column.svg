@@ -1,0 +1,317 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="733" role="img" aria-label="Tech Stack — current workflow, selected architecture, planned mobile">
+<!-- Existing profile icons plus Simple Icons v16 (Framer, Blender, Unity, shadcn/ui, NestJS, Swagger, Expo, Turborepo, GitHub Actions, TanStack), Spline official website logo embedded as a clipped image. React Native uses the React atom. Tools fill three equal slots per row from left to right. -->
+<defs>
+<linearGradient id="panel" x1="0" y1="0" x2="0.85" y2="1">
+<stop stop-color="#1D1B1C"/>
+<stop offset="1" stop-color="#161618"/>
+</linearGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="0.85" y2="1">
+<stop stop-color="#52382F"/>
+<stop offset=".43" stop-color="#292628"/>
+<stop offset="1" stop-color="#262628"/>
+</linearGradient>
+<style>
+.group {animation:enter .6s cubic-bezier(.2,.77,.25,1) both}
+.g1{animation-delay:.06s}.g2{animation-delay:.14s}.g3{animation-delay:.22s}.g4{animation-delay:.30s}
+@keyframes enter{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.group{animation:none}}
+</style>
+
+
+
+
+<symbol id="figma" viewBox="0 0 24 24">
+<path fill="#F24E1E" d="M8 0h4v8H8a4 4 0 1 1 0-8Z"/>
+<path fill="#FF7262" d="M12 0h4a4 4 0 1 1 0 8h-4Z"/>
+<path fill="#A259FF" d="M8 8h4v8H8a4 4 0 1 1 0-8Z"/>
+<circle cx="16" cy="12" r="4" fill="#1ABCFE"/>
+<path fill="#0ACF83" d="M8 16h4v4a4 4 0 1 1-4-4Z"/>
+</symbol>
+<symbol id="claude" viewBox="0 0 24 24">
+<path d="M13.30 12.00 L22.80 12.00" stroke="#D97757" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M12.95 12.55 L20.49 16.90" stroke="#D97757" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M12.32 12.51 L17.35 20.57" stroke="#D97757" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M12.02 13.30 L12.19 23.00" stroke="#D97757" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M11.25 13.30 L7.25 20.23" stroke="#D97757" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M10.97 12.62 L2.83 17.51" stroke="#D97757" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M10.70 12.00 L1.80 12.00" stroke="#D97757" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M10.96 11.40 L3.51 7.10" stroke="#D97757" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M11.50 11.13 L6.50 2.47" stroke="#D97757" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M11.95 10.50 L11.66 2.21" stroke="#D97757" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M12.55 11.05 L17.35 2.73" stroke="#D97757" stroke-width="2.1" stroke-linecap="round"/>
+<path d="M12.69 11.60 L20.66 7.00" stroke="#D97757" stroke-width="2.1" stroke-linecap="round"/>
+</symbol>
+<symbol id="typescript" viewBox="0 0 24 24">
+<rect width="24" height="24" rx="3.2" fill="#3178C6"/>
+<text x="22" y="19.8" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" text-anchor="end" fill="#fff" letter-spacing="-.9">TS</text>
+</symbol>
+<symbol id="react" viewBox="0 0 24 24">
+<g fill="none" stroke="#61DAFB" stroke-width="1.35">
+<ellipse cx="12" cy="12" rx="11.1" ry="4.5"/>
+<ellipse cx="12" cy="12" rx="11.1" ry="4.5" transform="rotate(60 12 12)"/>
+<ellipse cx="12" cy="12" rx="11.1" ry="4.5" transform="rotate(120 12 12)"/>
+</g>
+<circle cx="12" cy="12" r="2.2" fill="#61DAFB"/>
+</symbol>
+<symbol id="next" viewBox="0 0 24 24">
+<circle cx="12" cy="12" r="11.2" fill="#101113" stroke="#85858a" stroke-width=".6"/>
+<path d="M7.3 17V7l10.4 13.7M16.6 7v8.6" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+<symbol id="tailwind" viewBox="0 0 24 24">
+<path fill="#38BDF8" d="M12 5.2c-3.4 0-5.6 1.8-6.5 5.2 1.3-1.7 2.9-2.4 4.6-1.9 1 .3 1.7 1 2.4 1.7 1.2 1.3 2.7 2.8 5.9 2.8 3.4 0 5.6-1.7 6.5-5.2-1.3 1.7-2.9 2.4-4.6 1.9-1-.3-1.7-1-2.4-1.7C16.7 6.7 15.2 5.2 12 5.2ZM5.6 11.7c-3.4 0-5.6 1.8-6.5 5.2 1.3-1.7 2.9-2.4 4.6-1.9 1 .3 1.7 1 2.4 1.7 1.2 1.3 2.7 2.8 5.9 2.8 3.4 0 5.6-1.7 6.5-5.2-1.3 1.7-2.9 2.4-4.6 1.9-1-.3-1.7-1-2.4-1.7-1.2-1.3-2.7-2.8-5.9-2.8Z" transform="translate(.8 0) scale(.94 1)"/>
+</symbol>
+<symbol id="node" viewBox="0 0 24 24">
+<path d="M12 1.1 21.5 6.6v10.8L12 22.9l-9.5-5.5V6.6Z" fill="#273c24" stroke="#68A063" stroke-width="1.45" stroke-linejoin="round"/>
+<text x="12" y="16.2" font-family="Arial,Helvetica,sans-serif" font-size="10.8" font-weight="700" text-anchor="middle" fill="#92C978">JS</text>
+</symbol>
+<symbol id="postgres" viewBox="0 0 24 24">
+<path fill="#416993" stroke="#93B3D4" stroke-width=".6" stroke-linejoin="round" d="M11.4 3.8C8.9 1.5 4.4 1.9 2.6 5.7.9 9.3 2.2 14.9 5.7 17.1c.7.4 1.3.3 2.1-.5l1.2 1.2c.4 3.6 1.6 5 4.2 5 2.6 0 4.2-1.4 4-4.9l2-1.1c2.8-2.2 4.4-6.6 3-10.6-1.5-4.2-6.7-4.6-10.8-2.4Z"/>
+<path fill="none" stroke="#ecf4ff" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M4.7 7.2c-1.6 1.8-1.3 5 .7 6.8 1 .9 2.4 1.2 3.6.8M19.2 7.2c1.4 1.8 1.1 4.6-1 6.3-.8.7-1.8 1-2.2 1M8.1 5.8c2.1-1.5 5.7-1.7 7.5.1M9 15.2c.3-1.1.3-3.8 1.2-4.9M15.8 14.7l-.5 4.6c-.2 1.4-1.1 2.3-2.3 2.3-1.8 0-2.1-1.2-2.1-2.2"/>
+<circle cx="9.1" cy="9.1" r=".9" fill="#fff"/>
+<circle cx="15.5" cy="9.1" r=".9" fill="#fff"/>
+</symbol>
+<symbol id="supabase" viewBox="0 0 24 24">
+<path fill="#3ECF8E" d="M13.6 1.1a.8.8 0 0 1 1.4.5v9.2H23a.8.8 0 0 1 .6 1.3l-11.5 11a.8.8 0 0 1-1.4-.6v-9H1a.8.8 0 0 1-.6-1.4Z"/>
+<path fill="#239E72" d="M10.7 13.5v9a.8.8 0 0 0 1.4.6l11.5-11a.8.8 0 0 0-.6-1.3h-9l-3.3 2.7Z"/>
+</symbol>
+<symbol id="prisma" viewBox="0 0 24 24">
+<path fill="#E4E7EB" d="M12.8 1a.8.8 0 0 0-1.4-.1L1.8 17.3c-.3.5-.2 1.1.2 1.5l5 4.2a1.3 1.3 0 0 0 1.1.3l13.7-4a1 1 0 0 0 .6-1.4L12.8 1Zm-.7 4.2 6.1 11.4-9.4 2.9 3.3-14.3Z"/>
+</symbol>
+<symbol id="vscode" viewBox="0 0 24 24">
+<path fill="#007ACC" d="M18.4 1.2 23 3.5v17l-4.6 2.4L8.5 13.7l-5.4 4-2.2-2.2 4.4-4-4.4-4 2.2-2.2 5.4 4.1Z"/>
+<path fill="#2299E7" d="M18.4 1.2 23 3.5v17l-4.6 2.4V1.2ZM8.5 9.4l7.1-5.2V19.8l-7.1-6.1L5.3 11.5Z"/>
+<path fill="#0065A9" d="m8.5 9.4 9.9-8.2v6.1l-6.9 4.3 6.9 4.4v6.9L5.3 11.5Z"/>
+</symbol>
+<symbol id="git" viewBox="0 0 24 24">
+<rect x="3.2" y="3.2" width="17.6" height="17.6" rx="2" transform="rotate(45 12 12)" fill="#F05032"/>
+<path d="M7.7 5.8 16.8 14.9M11.3 9.4v8.8" fill="none" stroke="#FFF" stroke-width="1.6" stroke-linecap="round"/>
+<g fill="#fff">
+<circle cx="7.8" cy="5.8" r="1.55"/>
+<circle cx="11.3" cy="9.4" r="1.55"/>
+<circle cx="16.8" cy="14.9" r="1.55"/>
+<circle cx="11.3" cy="18.2" r="1.55"/>
+</g>
+</symbol>
+<symbol id="github" viewBox="0 0 24 24">
+<path fill="#f0f2f5" d="M12 .8C5.8.8.8 5.9.8 12.1c0 5 3.2 9.2 7.7 10.7.6.1.8-.2.8-.6v-2.1c-3.2.7-3.8-1.3-3.8-1.3-.5-1.3-1.2-1.7-1.2-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.6 1.2 3.2.9.1-.7.4-1.2.7-1.5-2.5-.3-5.1-1.3-5.1-5.6 0-1.2.4-2.2 1.1-3-.1-.3-.5-1.4.1-3 0 0 .9-.3 3.1 1.2 1-.3 2-.4 2.9-.4s2 .1 2.9.4c2.1-1.5 3.1-1.2 3.1-1.2.6 1.6.2 2.7.1 3 .7.8 1.1 1.8 1.1 3 0 4.3-2.6 5.3-5.2 5.6.4.4.8 1.1.8 2.1v3.1c0 .4.2.7.8.6 4.5-1.5 7.7-5.7 7.7-10.7C23.2 5.9 18.2.8 12 .8Z"/>
+</symbol>
+<symbol id="vercel" viewBox="0 0 24 24">
+<path fill="#F7F7F7" d="M12 2.2 23.5 22H.5Z"/>
+</symbol>
+<symbol id="framer" viewBox="0 0 24 24" fill="#F5F5F5">
+<path d="M4 0h16v8h-8zM4 8h8l8 8H4zM4 16h8v8z"/>
+</symbol>
+<symbol id="blender" viewBox="0 0 24 24" fill="#F5792A">
+<path d="M12.51 13.214c.046-.8.438-1.506 1.03-2.006a3.424 3.424 0 0 1 2.212-.79c.85 0 1.631.3 2.211.79.592.5.983 1.206 1.028 2.005.045.823-.285 1.586-.865 2.153a3.389 3.389 0 0 1-2.374.938 3.393 3.393 0 0 1-2.376-.938c-.58-.567-.91-1.33-.865-2.152M7.35 14.831c.006.314.106.922.256 1.398a7.372 7.372 0 0 0 1.593 2.757 8.227 8.227 0 0 0 2.787 2.001 8.947 8.947 0 0 0 3.66.76 8.964 8.964 0 0 0 3.657-.772 8.285 8.285 0 0 0 2.785-2.01 7.428 7.428 0 0 0 1.592-2.762 6.964 6.964 0 0 0 .25-3.074 7.123 7.123 0 0 0-1.016-2.779 7.764 7.764 0 0 0-1.852-2.043h.002L13.566 2.55l-.02-.015c-.492-.378-1.319-.376-1.86.002-.547.382-.609 1.015-.123 1.415l-.001.001 3.126 2.543-9.53.01h-.013c-.788.001-1.545.518-1.695 1.172-.154.665.38 1.217 1.2 1.22V8.9l4.83-.01-8.62 6.617-.034.025c-.813.622-1.075 1.658-.563 2.313.52.667 1.625.668 2.447.004L7.414 14s-.069.52-.063.831zm12.09 1.741c-.97.988-2.326 1.548-3.795 1.55-1.47.004-2.827-.552-3.797-1.538a4.51 4.51 0 0 1-1.036-1.622 4.282 4.282 0 0 1 .282-3.519 4.702 4.702 0 0 1 1.153-1.371c.942-.768 2.141-1.183 3.396-1.185 1.256-.002 2.455.41 3.398 1.175.48.391.87.854 1.152 1.367a4.28 4.28 0 0 1 .522 1.706 4.236 4.236 0 0 1-.239 1.811 4.54 4.54 0 0 1-1.035 1.626"/>
+</symbol>
+<symbol id="unity" viewBox="0 0 24 24" fill="#F1F1F1">
+<path d="m12.9288 4.2939 3.7997 2.1929c.1366.077.1415.2905 0 .3675l-4.515 2.6076a.4192.4192 0 0 1-.4246 0L7.274 6.8543c-.139-.0745-.1415-.293 0-.3675l3.7972-2.193V0L1.3758 5.5977V16.793l3.7177-2.1456v-4.3858c-.0025-.1565.1813-.2682.318-.1838l4.5148 2.6076a.4252.4252 0 0 1 .2136.3676v5.2127c.0025.1565-.1813.2682-.3179.1838l-3.7996-2.1929-3.7178 2.1457L12 24l9.6954-5.5977-3.7178-2.1457-3.7996 2.1929c-.1341.082-.3229-.0248-.3179-.1838V13.053c0-.1565.087-.2956.2136-.3676l4.5149-2.6076c.134-.082.3228.0224.3179.1838v4.3858l3.7177 2.1456V5.5977L12.9288 0Z"/>
+</symbol>
+<symbol id="shadcn" viewBox="0 0 24 24" fill="#F3F1F0">
+<path d="M22.219 11.784 11.784 22.219c-.407.407-.407 1.068 0 1.476.407.407 1.068.407 1.476 0L23.695 13.26c.407-.408.407-1.069 0-1.476-.408-.407-1.069-.407-1.476 0ZM20.132.305.305 20.132c-.407.407-.407 1.068 0 1.476.408.407 1.069.407 1.476 0L21.608 1.781c.407-.407.407-1.068 0-1.476-.408-.407-1.069-.407-1.476 0Z"/>
+</symbol>
+<symbol id="nest" viewBox="0 0 24 24" fill="#E0234E">
+<path d="M14.131.047c-.173 0-.334.037-.483.087.316.21.49.49.576.806.007.043.019.074.025.117a.681.681 0 0 1 .013.112c.024.545-.143.614-.26.936-.18.415-.13.861.086 1.22a.74.74 0 0 0 .074.137c-.235-1.568 1.073-1.803 1.314-2.293.019-.428-.334-.713-.613-.911a1.37 1.37 0 0 0-.732-.21zM16.102.4c-.024.143-.006.106-.012.18-.006.05-.006.112-.012.161-.013.05-.025.1-.044.149-.012.05-.03.1-.05.149l-.067.142c-.02.025-.031.05-.05.075l-.037.055a2.152 2.152 0 0 1-.093.124c-.037.038-.068.081-.112.112v.006c-.037.031-.074.068-.118.1-.13.099-.278.173-.415.266-.043.03-.087.056-.124.093a.906.906 0 0 0-.118.099c-.043.037-.074.074-.111.118-.031.037-.068.08-.093.124a1.582 1.582 0 0 0-.087.13c-.025.05-.043.093-.068.142-.019.05-.037.093-.05.143a2.007 2.007 0 0 0-.043.155c-.006.025-.006.056-.012.08-.007.025-.007.05-.013.075 0 .05-.006.105-.006.155 0 .037 0 .074.006.111 0 .05.006.1.019.155.006.05.018.1.03.15.02.049.032.098.05.148.013.03.031.062.044.087l-1.426-.552c-.241-.068-.477-.13-.719-.186l-.39-.093c-.372-.074-.75-.13-1.128-.167-.013 0-.019-.006-.031-.006A11.082 11.082 0 0 0 8.9 2.855c-.378.025-.756.074-1.134.136a12.45 12.45 0 0 0-.837.174l-.279.074c-.092.037-.18.08-.266.118l-.205.093c-.012.006-.024.006-.03.012-.063.031-.118.056-.174.087a2.738 2.738 0 0 0-.236.118c-.043.018-.086.043-.124.062a.559.559 0 0 1-.055.03c-.056.032-.112.063-.162.094a1.56 1.56 0 0 0-.148.093c-.044.03-.087.055-.124.086-.006.007-.013.007-.019.013-.037.025-.08.056-.118.087l-.012.012-.093.074c-.012.007-.025.019-.037.025-.031.025-.062.056-.093.08-.006.013-.019.02-.025.025-.037.038-.074.069-.111.106-.007 0-.007.006-.013.012a1.742 1.742 0 0 0-.111.106c-.007.006-.007.012-.013.012a1.454 1.454 0 0 0-.093.1c-.012.012-.03.024-.043.036a1.374 1.374 0 0 1-.106.112c-.006.012-.018.019-.024.03-.05.05-.093.1-.143.15l-.018.018c-.1.106-.205.211-.317.304-.111.1-.229.192-.347.273a3.777 3.777 0 0 1-.762.421c-.13.056-.267.106-.403.149-.26.056-.527.161-.756.18-.05 0-.105.012-.155.018l-.155.037-.149.056c-.05.019-.099.044-.148.068-.044.031-.093.056-.137.087a1.011 1.011 0 0 0-.124.106c-.043.03-.087.074-.124.111-.037.043-.074.08-.105.124-.031.05-.068.093-.093.143a1.092 1.092 0 0 0-.087.142c-.025.056-.05.106-.068.161-.019.05-.037.106-.056.161-.012.05-.025.1-.03.15 0 .005-.007.012-.007.018-.012.056-.012.13-.019.167C.006 7.95 0 7.986 0 8.03a.657.657 0 0 0 .074.31v.006c.019.037.044.075.069.112.024.037.05.074.08.111.031.031.068.069.106.1a.906.906 0 0 0 .117.099c.149.13.186.173.378.272.031.019.062.031.1.05.006 0 .012.006.018.006 0 .013 0 .019.006.031a1.272 1.272 0 0 0 .08.298c.02.037.032.074.05.111.007.013.013.025.02.031.024.05.049.093.073.137l.093.13c.031.037.069.08.106.118.037.037.074.068.118.105 0 0 .006.006.012.006.037.031.074.062.112.087a.986.986 0 0 0 .136.08c.043.025.093.05.142.069a.73.73 0 0 0 .124.043c.007.006.013.006.025.012.025.007.056.013.08.019-.018.335-.024.65.026.762.055.124.328-.254.6-.688-.036.428-.061.93 0 1.079.069.155.44-.329.763-.862 4.395-1.016 8.405 2.02 8.826 6.31-.08-.67-.905-1.041-1.283-.948-.186.458-.502 1.047-1.01 1.413.043-.41.025-.83-.062-1.24a4.009 4.009 0 0 1-.769 1.562c-.588.043-1.177-.242-1.487-.67-.025-.018-.031-.055-.05-.08-.018-.043-.037-.087-.05-.13a.515.515 0 0 1-.037-.13c-.006-.044-.006-.087-.006-.137v-.093a.992.992 0 0 1 .031-.13c.013-.043.025-.086.044-.13.024-.043.043-.087.074-.13.105-.298.105-.54-.087-.682a.706.706 0 0 0-.118-.062c-.024-.006-.055-.018-.08-.025l-.05-.018a.847.847 0 0 0-.13-.031.472.472 0 0 0-.13-.019 1.01 1.01 0 0 0-.136-.012c-.031 0-.062.006-.093.006a.484.484 0 0 0-.137.019c-.043.006-.086.012-.13.024a1.068 1.068 0 0 0-.13.044c-.043.018-.08.037-.124.056-.037.018-.074.043-.118.062-1.444.942-.582 3.148.403 3.787-.372.068-.75.148-.855.229l-.013.012c.267.161.546.298.837.416.397.13.818.247 1.004.297v.006a5.996 5.996 0 0 0 1.562.112c2.746-.192 4.996-2.281 5.405-5.033l.037.161c.019.112.043.23.056.347v.006c.012.056.018.112.025.162v.024c.006.056.012.112.012.162.006.068.012.136.012.204v.1c0 .03.007.067.007.098 0 .038-.007.075-.007.112v.087c0 .043-.006.08-.006.124 0 .025 0 .05-.006.08 0 .044-.006.087-.006.137-.006.018-.006.037-.006.055l-.02.143c0 .019 0 .037-.005.056-.007.062-.019.118-.025.18v.012l-.037.174v.018l-.037.167c0 .007-.007.02-.007.025a1.663 1.663 0 0 1-.043.168v.018c-.019.062-.037.118-.05.174-.006.006-.006.012-.006.012l-.056.186c-.024.062-.043.118-.068.18-.025.062-.043.124-.068.18-.025.062-.05.117-.074.18h-.007c-.024.055-.05.117-.08.173a.302.302 0 0 1-.019.043c-.006.006-.006.013-.012.019a5.867 5.867 0 0 1-1.742 2.082c-.05.031-.099.069-.149.106-.012.012-.03.018-.043.03a2.603 2.603 0 0 1-.136.094l.018.037h.007l.26-.037h.006c.161-.025.322-.056.483-.087.044-.006.093-.019.137-.031l.087-.019c.043-.006.086-.018.13-.024.037-.013.074-.02.111-.031.62-.15 1.221-.354 1.798-.595a9.926 9.926 0 0 1-3.85 3.142c.714-.05 1.426-.167 2.114-.366a9.903 9.903 0 0 0 5.857-4.68 9.893 9.893 0 0 1-1.667 3.986 9.758 9.758 0 0 0 1.655-1.376 9.824 9.824 0 0 0 2.61-5.268c.21.98.272 1.99.18 2.987 4.474-6.241.371-12.712-1.346-14.416-.006-.013-.012-.019-.012-.031-.006.006-.006.006-.006.012 0-.006 0-.006-.007-.012 0 .074-.006.148-.012.223a8.34 8.34 0 0 1-.062.415c-.03.136-.068.273-.105.41-.044.13-.093.266-.15.396a5.322 5.322 0 0 1-.185.378 4.735 4.735 0 0 1-.477.688c-.093.111-.192.21-.292.31a3.994 3.994 0 0 1-.18.155l-.142.124a3.459 3.459 0 0 1-.347.241 4.295 4.295 0 0 1-.366.211c-.13.062-.26.118-.39.174a4.364 4.364 0 0 1-.818.223c-.143.025-.285.037-.422.05a4.914 4.914 0 0 1-.297.012 4.66 4.66 0 0 1-.422-.025 3.137 3.137 0 0 1-.421-.062 3.136 3.136 0 0 1-.415-.105h-.007c.137-.013.273-.025.41-.05a4.493 4.493 0 0 0 .818-.223c.136-.05.266-.112.39-.174.13-.062.248-.13.372-.204.118-.08.235-.161.347-.248.112-.087.217-.18.316-.279.105-.093.198-.198.291-.304.093-.111.18-.223.26-.334.013-.019.026-.044.038-.062.062-.1.124-.199.18-.298a4.272 4.272 0 0 0 .334-.775c.044-.13.075-.266.106-.403.025-.142.05-.278.062-.415.012-.142.025-.285.025-.421 0-.1-.007-.199-.013-.298a6.726 6.726 0 0 0-.05-.415 4.493 4.493 0 0 0-.092-.415c-.044-.13-.087-.267-.137-.397-.05-.13-.111-.26-.173-.384-.069-.124-.137-.248-.211-.366a6.843 6.843 0 0 0-.248-.34c-.093-.106-.186-.212-.285-.317a3.878 3.878 0 0 0-.161-.155c-.28-.217-.57-.421-.862-.607a1.154 1.154 0 0 0-.124-.062 2.415 2.415 0 0 0-.589-.26Z"/>
+</symbol>
+<symbol id="swagger" viewBox="0 0 24 24" fill="#85EA2D">
+<path d="M12 0C5.383 0 0 5.383 0 12s5.383 12 12 12c6.616 0 12-5.383 12-12S18.616 0 12 0zm0 1.144c5.995 0 10.856 4.86 10.856 10.856 0 5.995-4.86 10.856-10.856 10.856-5.996 0-10.856-4.86-10.856-10.856C1.144 6.004 6.004 1.144 12 1.144zM8.37 5.868a6.707 6.707 0 0 0-.423.005c-.983.056-1.573.517-1.735 1.472-.115.665-.096 1.348-.143 2.017-.013.35-.05.697-.115 1.038-.134.609-.397.798-1.016.83a2.65 2.65 0 0 0-.244.042v1.463c1.126.055 1.278.452 1.37 1.629.033.429-.013.858.015 1.287.018.406.073.808.156 1.2.259 1.075 1.307 1.435 2.575 1.218v-1.283c-.203 0-.383.005-.558 0-.43-.013-.591-.12-.632-.535-.056-.535-.042-1.08-.075-1.62-.064-1.001-.175-1.988-1.153-2.625.503-.37.868-.812.983-1.398.083-.41.134-.821.166-1.237.028-.415-.023-.84.014-1.25.06-.665.102-.937.9-.91.12 0 .235-.017.369-.027v-1.31c-.16 0-.31-.004-.454-.006zm7.593.009a4.247 4.247 0 0 0-.813.06v1.274c.245 0 .434 0 .623.005.328.004.577.13.61.494.032.332.031.669.064 1.006.065.669.101 1.347.217 2.007.102.544.475.95.941 1.283-.817.549-1.057 1.333-1.098 2.215-.023.604-.037 1.213-.069 1.822-.028.554-.222.734-.78.748-.157.004-.31.018-.484.028v1.305c.327 0 .627.019.927 0 .932-.055 1.495-.507 1.68-1.412.078-.498.124-1 .138-1.504.032-.461.028-.927.074-1.384.069-.715.397-1.01 1.112-1.057a.972.972 0 0 0 .199-.046v-1.463c-.12-.014-.204-.027-.291-.032-.536-.023-.804-.203-.937-.71a5.146 5.146 0 0 1-.152-.993c-.037-.618-.033-1.241-.074-1.86-.08-1.192-.794-1.753-1.887-1.786zm-6.89 5.28a.844.844 0 0 0-.083 1.684h.055a.83.83 0 0 0 .877-.78v-.046a.845.845 0 0 0-.83-.858zm2.911 0a.808.808 0 0 0-.834.78c0 .027 0 .05.004.078 0 .503.342.826.859.826.507 0 .826-.332.826-.853-.005-.503-.342-.836-.855-.831zm2.963 0a.861.861 0 0 0-.876.835c0 .47.378.849.849.849h.009c.425.074.853-.337.881-.83.023-.457-.392-.854-.863-.854z"/>
+</symbol>
+<symbol id="expo" viewBox="0 0 24 24" fill="#F1F2F4">
+<path d="M0 20.084c.043.53.23 1.063.718 1.778.58.849 1.576 1.315 2.303.567.49-.505 5.794-9.776 8.35-13.29a.761.761 0 011.248 0c2.556 3.514 7.86 12.785 8.35 13.29.727.748 1.723.282 2.303-.567.57-.835.728-1.42.728-2.046 0-.426-8.26-15.798-9.092-17.078-.8-1.23-1.044-1.498-2.397-1.542h-1.032c-1.353.044-1.597.311-2.398 1.542C8.267 3.991.33 18.758 0 19.77Z"/>
+</symbol>
+<symbol id="turbo" viewBox="0 0 24 24" fill="#F64F66">
+<path d="M11.9906 4.1957c-4.2998 0-7.7981 3.501-7.7981 7.8043s3.4983 7.8043 7.7981 7.8043c4.2999 0 7.7982-3.501 7.7982-7.8043s-3.4983-7.8043-7.7982-7.8043m0 11.843c-2.229 0-4.0356-1.8079-4.0356-4.0387s1.8065-4.0387 4.0356-4.0387S16.0262 9.7692 16.0262 12s-1.8065 4.0388-4.0356 4.0388m.6534-13.1249V0C18.9726.3386 24 5.5822 24 12s-5.0274 11.66-11.356 12v-2.9139c4.7167-.3372 8.4516-4.2814 8.4516-9.0861s-3.735-8.749-8.4516-9.0861M5.113 17.9586c-1.2502-1.4446-2.0562-3.2845-2.2-5.3046H0c.151 2.8266 1.2808 5.3917 3.051 7.3668l2.0606-2.0622zM11.3372 24v-2.9139c-2.02-.1439-3.8584-.949-5.3019-2.2018l-2.0606 2.0623c1.975 1.773 4.538 2.9022 7.361 3.0534z"/>
+</symbol>
+<symbol id="actions" viewBox="0 0 24 24" fill="#2088FF">
+<path d="M10.984 13.836a.5.5 0 0 1-.353-.146l-.745-.743a.5.5 0 1 1 .706-.708l.392.391 1.181-1.18a.5.5 0 0 1 .708.707l-1.535 1.533a.504.504 0 0 1-.354.146zm9.353-.147l1.534-1.532a.5.5 0 0 0-.707-.707l-1.181 1.18-.392-.391a.5.5 0 1 0-.706.708l.746.743a.497.497 0 0 0 .706-.001zM4.527 7.452l2.557-1.585A1 1 0 0 0 7.09 4.17L4.533 2.56A1 1 0 0 0 3 3.406v3.196a1.001 1.001 0 0 0 1.527.85zm2.03-2.436L4 6.602V3.406l2.557 1.61zM24 12.5c0 1.93-1.57 3.5-3.5 3.5a3.503 3.503 0 0 1-3.46-3h-2.08a3.503 3.503 0 0 1-3.46 3 3.502 3.502 0 0 1-3.46-3h-.558c-.972 0-1.85-.399-2.482-1.042V17c0 1.654 1.346 3 3 3h.04c.244-1.693 1.7-3 3.46-3 1.93 0 3.5 1.57 3.5 3.5S13.43 24 11.5 24a3.502 3.502 0 0 1-3.46-3H8c-2.206 0-4-1.794-4-4V9.899A5.008 5.008 0 0 1 0 5c0-2.757 2.243-5 5-5s5 2.243 5 5a5.005 5.005 0 0 1-4.952 4.998A2.482 2.482 0 0 0 7.482 12h.558c.244-1.693 1.7-3 3.46-3a3.502 3.502 0 0 1 3.46 3h2.08a3.503 3.503 0 0 1 3.46-3c1.93 0 3.5 1.57 3.5 3.5zm-15 8c0 1.378 1.122 2.5 2.5 2.5s2.5-1.122 2.5-2.5-1.122-2.5-2.5-2.5S9 19.122 9 20.5zM5 9c2.206 0 4-1.794 4-4S7.206 1 5 1 1 2.794 1 5s1.794 4 4 4zm9 3.5c0-1.378-1.122-2.5-2.5-2.5S9 11.122 9 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5zm9 0c0-1.378-1.122-2.5-2.5-2.5S18 11.122 18 12.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5zm-13 8a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0zm2 0a.5.5 0 1 0 1 0 .5.5 0 0 0-1 0zm12 0c0 1.93-1.57 3.5-3.5 3.5a3.503 3.503 0 0 1-3.46-3.002c-.007.001-.013.005-.021.005l-.506.017h-.017a.5.5 0 0 1-.016-.999l.506-.017c.018-.002.035.006.052.007A3.503 3.503 0 0 1 20.5 17c1.93 0 3.5 1.57 3.5 3.5zm-1 0c0-1.378-1.122-2.5-2.5-2.5S18 19.122 18 20.5s1.122 2.5 2.5 2.5 2.5-1.122 2.5-2.5z"/>
+</symbol>
+<symbol id="tanstack" viewBox="0 0 24 24" fill="#F1F2F4">
+<path d="M12 0c6.627 0 9.166 4.102 9.166 12S18.626 24 12 24s-9.166-4.096-9.166-12c0-7.898 2.54-12 9.166-12m3.031 17.485c-.861 0-1.33.234-1.708.423-.327.164-.582.292-1.148.292-.567 0-.822-.128-1.148-.292-.378-.189-.848-.423-1.71-.423-.86 0-1.33.234-1.708.423-.327.164-.581.292-1.148.292v1.251c.862 0 1.331-.234 1.709-.423.326-.163.581-.292 1.148-.292s.821.129 1.148.292c.378.189.847.423 1.709.423.861 0 1.33-.234 1.709-.423.326-.163.58-.292 1.147-.292s.822.129 1.148.292c.378.189.848.423 1.71.423v-1.25c-.565 0-.822-.13-1.149-.293-.377-.189-.847-.423-1.709-.423m.41-12.536c.65-.586 0-1.648-.813-1.328-.45.18-.873.438-1.251.779a4.2 4.2 0 0 0-1.202 1.94 4.2 4.2 0 0 0-1.203-1.94 4.3 4.3 0 0 0-1.25-.779c-.814-.32-1.463.742-.814 1.328l2.385 2.153a4.86 4.86 0 0 0-2.731-.839c-.552 0-1.082.09-1.58.26-.836.284-.604 1.532.275 1.532h3.326a4.2 4.2 0 0 0-2.012.988 4 4 0 0 0-.9 1.165c-.403.776.588 1.529 1.237.948l2.686-2.42-.2 6.656c0 .08-.047.158-.107.223a5 5 0 0 1-.257-.123c-.378-.189-.848-.423-1.71-.423-.861 0-1.33.234-1.708.423-.327.164-.581.292-1.148.292v1.251c.861 0 1.33-.234 1.709-.423.326-.164.58-.292 1.148-.292.566 0 .821.128 1.148.292.377.189.847.423 1.708.423.862 0 1.332-.234 1.71-.423.326-.164.58-.292 1.147-.292s.822.128 1.148.292c.378.189.848.423 1.71.423v-1.25c-.565 0-.822-.13-1.149-.293v-.005c-.378-.19-.847-.424-1.709-.424-.861 0-1.33.235-1.709.424-.097.045-.189.094-.283.131a.34.34 0 0 1-.12-.232l-.2-6.69 2.722 2.457c.65.587 1.64-.166 1.236-.948a4.11 4.11 0 0 0-2.911-2.153h3.326c.882 0 1.108-1.245.275-1.531a4.88 4.88 0 0 0-4.311.578l2.385-2.152z"/>
+</symbol>
+<symbol id="spline" viewBox="0 0 24 24">
+<clipPath id="spline-orb-clip">
+<circle cx="12" cy="12" r="11.8"/>
+</clipPath>
+<image x="-.4" y="-.4" width="24.8" height="24.8" clip-path="url(#spline-orb-clip)" xlink:href="data:image/jpeg;base64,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"/>
+</symbol>
+</defs>
+<style>.panel{width:calc(100% - 2px);height:calc(100% - 2px)}.label-split{display:none}@media(max-width:680px){.label-long{display:none}.label-split{display:inline}}</style>
+<g font-family="Segoe UI,Arial,sans-serif">
+<svg x="0" y="0" width="49.2%" height="239">
+<rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
+<rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
+<text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Design &amp; AI</text>
+<text x="28" y="49" font-size="14" fill="#BDB7B5">Current design toolkit</text>
+<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#figma" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Figma</text>
+</svg>
+<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#framer" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Framer</text>
+</svg>
+<svg x="83.33333333333333%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#blender" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Blender</text>
+</svg>
+<svg x="16.666666666666668%" y="148" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#spline" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Spline</text>
+</svg>
+<svg x="50%" y="148" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#unity" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Unity</text>
+</svg>
+<svg x="83.33333333333333%" y="148" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#claude" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Claude</text>
+</svg>
+</svg>
+<svg x="50.8%" y="0" width="49.2%" height="239">
+<rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
+<rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
+<text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Frontend</text>
+<text x="28" y="49" font-size="14" fill="#BDB7B5">Selected architecture</text>
+<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#typescript" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">TypeScript</text>
+</svg>
+<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#react" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">React</text>
+</svg>
+<svg x="83.33333333333333%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#next" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Next.js</text>
+</svg>
+<svg x="16.666666666666668%" y="148" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#tailwind" x="-14" y="7" width="28" height="28"/>
+<text class="label-long" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Tailwind CSS</text>
+<text class="label-split" y="55" text-anchor="middle" font-size="14" fill="#D8D3D2">
+<tspan x="0">Tailwind</tspan>
+<tspan x="0" dy="14">CSS</tspan>
+</text>
+</svg>
+<svg x="50%" y="148" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#shadcn" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">shadcn/ui</text>
+</svg>
+<svg x="83.33333333333333%" y="148" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#tanstack" x="-14" y="7" width="28" height="28"/>
+<text class="label-long" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">TanStack Query</text>
+<text class="label-split" y="55" text-anchor="middle" font-size="14" fill="#D8D3D2">
+<tspan x="0">TanStack</tspan>
+<tspan x="0" dy="14">Query</tspan>
+</text>
+</svg>
+</svg>
+<svg x="0" y="247" width="49.2%" height="239">
+<rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
+<rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
+<text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Backend &amp; Data</text>
+<text x="28" y="49" font-size="14" fill="#BDB7B5">Selected architecture</text>
+<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#node" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Node.js</text>
+</svg>
+<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#nest" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">NestJS</text>
+</svg>
+<svg x="83.33333333333333%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#postgres" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">PostgreSQL</text>
+</svg>
+<svg x="16.666666666666668%" y="148" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#supabase" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Supabase</text>
+</svg>
+<svg x="50%" y="148" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#prisma" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Prisma</text>
+</svg>
+<svg x="83.33333333333333%" y="148" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#swagger" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Swagger</text>
+</svg>
+</svg>
+<svg x="50.8%" y="247" width="49.2%" height="239">
+<rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
+<rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
+<text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Mobile Development</text>
+<text x="28" y="49" font-size="14" fill="#E69072">Planned · web first</text>
+<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#react" x="-14" y="7" width="28" height="28"/>
+<text class="label-long" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">React Native</text>
+<text class="label-split" y="55" text-anchor="middle" font-size="14" fill="#D8D3D2">
+<tspan x="0">React</tspan>
+<tspan x="0" dy="14">Native</tspan>
+</text>
+</svg>
+<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#expo" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Expo</text>
+</svg>
+</svg>
+<svg x="0" y="494" width="49.2%" height="239">
+<rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
+<rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
+<text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Development &amp; Workflow</text>
+<text x="28" y="49" font-size="14" fill="#BDB7B5">Workflow &amp; selected tooling</text>
+<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#vscode" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">VS Code</text>
+</svg>
+<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#git" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Git</text>
+</svg>
+<svg x="83.33333333333333%" y="64" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#github" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">GitHub</text>
+</svg>
+<svg x="16.666666666666668%" y="148" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#turbo" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Turborepo</text>
+</svg>
+<svg x="50%" y="148" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#vercel" x="-14" y="7" width="28" height="28"/>
+<text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Vercel</text>
+</svg>
+<svg x="83.33333333333333%" y="148" width="1" height="1" overflow="visible">
+<rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
+<use xlink:href="#actions" x="-14" y="7" width="28" height="28"/>
+<text class="label-long" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">GitHub Actions</text>
+<text class="label-split" y="55" text-anchor="middle" font-size="14" fill="#D8D3D2">
+<tspan x="0">GitHub</tspan>
+<tspan x="0" dy="14">Actions</tspan>
+</text>
+</svg>
+</svg>
+</g>
+</svg>
