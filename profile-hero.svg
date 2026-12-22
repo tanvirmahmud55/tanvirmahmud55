@@ -82,7 +82,7 @@
 <path d="M778 30V14M769 24H787M773 19H783"/><circle cx="778" cy="13" r="2" fill="#ffc099"/>
 <path d="M633 83Q624 125 640 174Q699 192 787 174Q801 126 793 83Z" fill="url(#round-wall)"/>
 <path d="M633 83H793L791 114H635Z" fill="#352320"/>
-<g aria-label="TAMFAR" fill="#efb28d" fill-rule="evenodd" stroke="none" transform="translate(641 89) scale(.086) translate(-188 -908)">
+<g aria-label="TAMFAR" fill="#efb28d" fill-rule="evenodd" stroke="none" transform="translate(654.38 90.85) scale(.070) translate(-188 -908)">
 <path d="M189 908H420V958H336V1139H286V958H189Z"/>
 <path id="brand-a" d="M410 1139L513 908H583L686 1139H632L613 1096H483L464 1139ZM503 1053H594L548 951Z"/>
 <path d="M728 1139V908H814L880 1089L946 908H1032V1139H983V953L915 1139H845L777 953V1139ZM1096 1139V908H1313V958H1146V1007H1313V1057H1146V1139Z"/>
