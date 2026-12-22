@@ -2,6 +2,8 @@
 
 ## About Me
 
+**Founder @ Tamfar | Product Designer | AI-Driven Products & Spatial Experiences**
+
 **Curious by nature.** Drawn to the intersection of design, technology, and AI. I believe meaningful products begin with thoughtful questions and evolve through exploration.
 
 ## Tech Stack
