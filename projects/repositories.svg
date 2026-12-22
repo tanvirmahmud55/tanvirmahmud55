@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="266" height="86" viewBox="0 0 266 86" role="img" aria-label="All repositories Browse on GitHub">
+<title>All repositories Browse on GitHub</title>
+<defs>
+<linearGradient id="panel" x2=".85" y2="1"><stop stop-color="#1D1B1C"/><stop offset="1" stop-color="#161618"/></linearGradient>
+<linearGradient id="edge" x2=".85" y2="1"><stop stop-color="#52382F"/><stop offset=".43" stop-color="#292628"/><stop offset="1" stop-color="#262628"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="264" height="84" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
+<rect x="16" y="20" width="46" height="46" rx="10" fill="#222225" stroke="#343235"/>
+<g transform="translate(25 29)" stroke="#E69072" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M2 7l12-5 12 5-12 6Z M2 13l12 6 12-6 M2 19l12 6 12-6"/></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="76" y="37" font-size="15.2" font-weight="600" fill="#F0E7E4">All repositories</text>
+<text x="76" y="58" font-size="14" fill="#D8D3D2">Browse on GitHub</text>
+</g>
+<path d="M235 32l10-10m-9 0h9v9" stroke="#D97757" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
