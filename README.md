@@ -12,3 +12,7 @@
   <source media="(max-width: 767px)" srcset="https://github.com/tanvirmahmud55/tanvirmahmud55/raw/refs/heads/main/profile-stack-mobile.svg">
   <img src="https://github.com/tanvirmahmud55/tanvirmahmud55/raw/refs/heads/main/profile-stack.svg" alt="Design and AI: Figma, Claude. Frontend: TypeScript, React, Next.js, Tailwind CSS. Backend and data: Node.js, PostgreSQL, Supabase, Prisma. Workflow: VS Code, Git, GitHub, Vercel.">
 </picture>
+
+## Contact
+
+[![LinkedIn · @tanvirmahmud55](contact/linkedin.svg)](https://www.linkedin.com/in/tanvirmahmud55/) [![Instagram · @tanvirmahmud55](contact/instagram.svg)](https://www.instagram.com/tanvirmahmud55/) [![Email · tanvir@tamfar.com](contact/email.svg)](mailto:tanvir@tamfar.com)
