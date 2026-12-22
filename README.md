@@ -8,7 +8,7 @@
 
 ## Portfolio
 
-[![Tanvir Mahmud — tanvir.tamfar.com](projects/portfolio.svg)](https://tanvir.tamfar.com/)
+<a href="https://tanvir.tamfar.com/"><picture><source media="(max-width: 449px)" srcset="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/83e6eaeff995493324a9f9b549abc7ae70b558e3/projects/portfolio.svg#compact"><source media="(min-width: 1024px) and (max-width: 1215px)" srcset="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/83e6eaeff995493324a9f9b549abc7ae70b558e3/projects/portfolio.svg#laptop"><source media="(min-width: 625px) and (max-width: 767px), (min-width: 960px) and (max-width: 1023px)" srcset="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/83e6eaeff995493324a9f9b549abc7ae70b558e3/projects/portfolio.svg#wide"><source media="(max-width: 1023px)" srcset="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/83e6eaeff995493324a9f9b549abc7ae70b558e3/projects/portfolio.svg#tablet"><img width="100%" src="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/83e6eaeff995493324a9f9b549abc7ae70b558e3/projects/portfolio.svg" alt="Tanvir Mahmud — tanvir.tamfar.com"></picture></a>
 
 ## Tech Stack
 
