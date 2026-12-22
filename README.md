@@ -6,6 +6,10 @@
 
 **Curious by nature.** Drawn to the intersection of design, technology, and AI. I believe meaningful products begin with thoughtful questions and evolve through exploration.
 
+## Portfolio
+
+[![Tanvir Mahmud — tanvir.tamfar.com](projects/portfolio.svg)](https://tanvir.tamfar.com/)
+
 ## Tech Stack
 
 <picture>
