@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="733" role="img" aria-label="Tech Stack — current workflow, selected architecture, planned mobile">
-<!-- Existing profile icons plus Simple Icons v16 (Framer, Blender, Unity, shadcn/ui, NestJS, Swagger, Expo, Turborepo, GitHub Actions, TanStack), Spline official website logo embedded as a clipped image. React Native uses the React atom. Tools fill three equal slots per row from left to right. -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="872" role="img" aria-label="Tech Stack — current workflow, selected architecture, planned mobile">
+<!-- Embedded brand marks retained from approved profile. Layout: 20px minimum panel padding, 22px subtitle-to-icon gap, 100px tool row pitch and 16px vertical card gap. -->
 <defs>
 <linearGradient id="panel" x1="0" y1="0" x2="0.85" y2="1">
 <stop stop-color="#1D1B1C"/>
@@ -135,182 +135,192 @@
 <image x="-.4" y="-.4" width="24.8" height="24.8" clip-path="url(#spline-orb-clip)" xlink:href="data:image/jpeg;base64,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"/>
 </symbol>
 </defs>
-<style>.panel{width:calc(100% - 2px);height:calc(100% - 2px)}.label-split{display:none}@media(max-width:680px){.label-long{display:none}.label-split{display:inline}}</style>
+<style>.panel{width:calc(100% - 2px);height:calc(100% - 2px)}.tools-grid{width:calc(100% - 40px);overflow:visible}.label-split{display:none}@media(max-width:680px){.label-long{display:none}.label-split{display:inline}}</style>
 <g font-family="Segoe UI,Arial,sans-serif">
-<svg x="0" y="0" width="49.2%" height="239">
+<svg x="0" y="0" width="49.2%" height="280">
 <rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
-<rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
-<text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Design &amp; AI</text>
-<text x="28" y="49" font-size="14" fill="#BDB7B5">Current design toolkit</text>
-<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<rect x="20" y="20" width="3" height="17" rx="1.5" fill="#D97757"/>
+<text x="32" y="34" font-size="15.2" font-weight="600" fill="#F0E7E4">Design &amp; AI</text>
+<text x="32" y="55" font-size="14" fill="#BDB7B5">Current design toolkit</text>
+<svg class="tools-grid" x="20" y="0" width="100%" height="280" overflow="visible">
+<svg x="16.666666666666668%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#figma" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Figma</text>
 </svg>
-<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<svg x="50%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#framer" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Framer</text>
 </svg>
-<svg x="83.33333333333333%" y="64" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#blender" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Blender</text>
 </svg>
-<svg x="16.666666666666668%" y="148" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="180" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#spline" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Spline</text>
 </svg>
-<svg x="50%" y="148" width="1" height="1" overflow="visible">
+<svg x="50%" y="180" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#unity" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Unity</text>
 </svg>
-<svg x="83.33333333333333%" y="148" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="180" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#claude" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Claude</text>
 </svg>
 </svg>
-<svg x="50.8%" y="0" width="49.2%" height="239">
+</svg>
+<svg x="50.8%" y="0" width="49.2%" height="280">
 <rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
-<rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
-<text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Frontend</text>
-<text x="28" y="49" font-size="14" fill="#BDB7B5">Selected architecture</text>
-<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<rect x="20" y="20" width="3" height="17" rx="1.5" fill="#D97757"/>
+<text x="32" y="34" font-size="15.2" font-weight="600" fill="#F0E7E4">Frontend</text>
+<text x="32" y="55" font-size="14" fill="#BDB7B5">Selected architecture</text>
+<svg class="tools-grid" x="20" y="0" width="100%" height="280" overflow="visible">
+<svg x="16.666666666666668%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#typescript" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">TypeScript</text>
 </svg>
-<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<svg x="50%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#react" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">React</text>
 </svg>
-<svg x="83.33333333333333%" y="64" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#next" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Next.js</text>
 </svg>
-<svg x="16.666666666666668%" y="148" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="180" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#tailwind" x="-14" y="7" width="28" height="28"/>
 <text class="label-long" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Tailwind CSS</text>
-<text class="label-split" y="55" text-anchor="middle" font-size="14" fill="#D8D3D2">
+<text class="label-split" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">
 <tspan x="0">Tailwind</tspan>
 <tspan x="0" dy="14">CSS</tspan>
 </text>
 </svg>
-<svg x="50%" y="148" width="1" height="1" overflow="visible">
+<svg x="50%" y="180" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#shadcn" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">shadcn/ui</text>
 </svg>
-<svg x="83.33333333333333%" y="148" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="180" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#tanstack" x="-14" y="7" width="28" height="28"/>
 <text class="label-long" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">TanStack Query</text>
-<text class="label-split" y="55" text-anchor="middle" font-size="14" fill="#D8D3D2">
+<text class="label-split" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">
 <tspan x="0">TanStack</tspan>
 <tspan x="0" dy="14">Query</tspan>
 </text>
 </svg>
 </svg>
-<svg x="0" y="247" width="49.2%" height="239">
+</svg>
+<svg x="0" y="296" width="49.2%" height="280">
 <rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
-<rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
-<text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Backend &amp; Data</text>
-<text x="28" y="49" font-size="14" fill="#BDB7B5">Selected architecture</text>
-<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<rect x="20" y="20" width="3" height="17" rx="1.5" fill="#D97757"/>
+<text x="32" y="34" font-size="15.2" font-weight="600" fill="#F0E7E4">Backend &amp; Data</text>
+<text x="32" y="55" font-size="14" fill="#BDB7B5">Selected architecture</text>
+<svg class="tools-grid" x="20" y="0" width="100%" height="280" overflow="visible">
+<svg x="16.666666666666668%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#node" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Node.js</text>
 </svg>
-<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<svg x="50%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#nest" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">NestJS</text>
 </svg>
-<svg x="83.33333333333333%" y="64" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#postgres" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">PostgreSQL</text>
 </svg>
-<svg x="16.666666666666668%" y="148" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="180" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#supabase" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Supabase</text>
 </svg>
-<svg x="50%" y="148" width="1" height="1" overflow="visible">
+<svg x="50%" y="180" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#prisma" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Prisma</text>
 </svg>
-<svg x="83.33333333333333%" y="148" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="180" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#swagger" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Swagger</text>
 </svg>
 </svg>
-<svg x="50.8%" y="247" width="49.2%" height="239">
+</svg>
+<svg x="50.8%" y="296" width="49.2%" height="280">
 <rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
-<rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
-<text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Mobile Development</text>
-<text x="28" y="49" font-size="14" fill="#BDB7B5">Selected app architecture</text>
-<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<rect x="20" y="20" width="3" height="17" rx="1.5" fill="#D97757"/>
+<text x="32" y="34" font-size="15.2" font-weight="600" fill="#F0E7E4">Mobile Development</text>
+<text x="32" y="55" font-size="14" fill="#BDB7B5">Selected app architecture</text>
+<svg class="tools-grid" x="20" y="0" width="100%" height="280" overflow="visible">
+<svg x="16.666666666666668%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#react" x="-14" y="7" width="28" height="28"/>
 <text class="label-long" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">React Native</text>
-<text class="label-split" y="55" text-anchor="middle" font-size="14" fill="#D8D3D2">
+<text class="label-split" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">
 <tspan x="0">React</tspan>
 <tspan x="0" dy="14">Native</tspan>
 </text>
 </svg>
-<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<svg x="50%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#expo" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Expo</text>
 </svg>
 </svg>
-<svg x="0" y="494" width="49.2%" height="239">
+</svg>
+<svg x="0" y="592" width="49.2%" height="280">
 <rect class="panel" x="1" y="1" rx="13" fill="url(#panel)" stroke="url(#edge)"/>
-<rect x="16" y="15" width="3" height="17" rx="1.5" fill="#D97757"/>
-<text x="28" y="29" font-size="15.2" font-weight="600" fill="#F0E7E4">Development &amp; Workflow</text>
-<text x="28" y="49" font-size="14" fill="#BDB7B5">Workflow &amp; selected tooling</text>
-<svg x="16.666666666666668%" y="64" width="1" height="1" overflow="visible">
+<rect x="20" y="20" width="3" height="17" rx="1.5" fill="#D97757"/>
+<text x="32" y="34" font-size="15.2" font-weight="600" fill="#F0E7E4">Development &amp; Workflow</text>
+<text x="32" y="55" font-size="14" fill="#BDB7B5">Workflow &amp; selected tooling</text>
+<svg class="tools-grid" x="20" y="0" width="100%" height="280" overflow="visible">
+<svg x="16.666666666666668%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#vscode" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">VS Code</text>
 </svg>
-<svg x="50%" y="64" width="1" height="1" overflow="visible">
+<svg x="50%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#git" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Git</text>
 </svg>
-<svg x="83.33333333333333%" y="64" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="80" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#github" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">GitHub</text>
 </svg>
-<svg x="16.666666666666668%" y="148" width="1" height="1" overflow="visible">
+<svg x="16.666666666666668%" y="180" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#turbo" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Turborepo</text>
 </svg>
-<svg x="50%" y="148" width="1" height="1" overflow="visible">
+<svg x="50%" y="180" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#vercel" x="-14" y="7" width="28" height="28"/>
 <text y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">Vercel</text>
 </svg>
-<svg x="83.33333333333333%" y="148" width="1" height="1" overflow="visible">
+<svg x="83.33333333333333%" y="180" width="1" height="1" overflow="visible">
 <rect x="-21" width="42" height="42" rx="10" fill="#222225" stroke="#343235" stroke-width=".8"/>
 <use xlink:href="#actions" x="-14" y="7" width="28" height="28"/>
 <text class="label-long" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">GitHub Actions</text>
-<text class="label-split" y="55" text-anchor="middle" font-size="14" fill="#D8D3D2">
+<text class="label-split" y="62" text-anchor="middle" font-size="14" fill="#D8D3D2">
 <tspan x="0">GitHub</tspan>
 <tspan x="0" dy="14">Actions</tspan>
 </text>
+</svg>
 </svg>
 </svg>
 </g>
