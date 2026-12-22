@@ -37,6 +37,16 @@
   @keyframes breathing{from{opacity:.65}to{opacity:1}}
   @keyframes water{from{transform:translateX(-8px);opacity:.5}to{transform:translateX(8px);opacity:.9}}
   @media(prefers-reduced-motion:reduce){.identity,.role,.shine,.mist1,.mist2,.light,.ripples{animation:none!important}.shine,.current{display:none}}
+
+  .branch,.frond{transform-origin:0 0;animation:breeze 7.8s ease-in-out infinite}
+  .frond{animation-name:rustle;animation-duration:5.7s}
+  .dish{transform-origin:0px 22px;animation:track 19s ease-in-out infinite}
+  .beacon{animation:signal 3.8s ease-in-out infinite}
+  @keyframes breeze{0%,100%{transform:rotate(-1deg) translateX(-.6px)}36%{transform:rotate(2.4deg) translateX(1.6px)}58%{transform:rotate(.4deg)}72%{transform:rotate(1.2deg) translateX(.7px)}}
+  @keyframes rustle{0%,100%{transform:rotate(-1.8deg)}38%{transform:rotate(3.4deg)}60%{transform:rotate(.5deg)}73%{transform:rotate(1.7deg)}}
+  @keyframes track{0%,15%,100%{transform:rotate(0deg)}37%,54%{transform:rotate(9deg)}79%,86%{transform:rotate(-5deg)}}
+  @keyframes signal{0%,22%,100%{opacity:.12}42%,52%{opacity:1}78%{opacity:.12}}
+  @media(prefers-reduced-motion:reduce){.branch,.frond,.dish,.beacon{animation:none!important}}
 </style>
 <g clip-path="url(#frame)">
   <rect width="820" height="226" fill="url(#surface)"/>
@@ -49,10 +59,10 @@
 <defs>
 <g id="crown"><path transform="translate(34 -3) rotate(32)" d="M-3 0Q1-4 4 0Q2 3-3 0"/><path transform="translate(33 -1) rotate(44)" d="M-3 0Q1-4 5 0Q2 3-3 0"/><path transform="translate(31 2) rotate(56)" d="M-3 0Q1-4 6 0Q2 3-3 0"/><path transform="translate(28 4) rotate(68)" d="M-3 0Q1-4 7 0Q2 3-3 0"/><path transform="translate(23 6) rotate(80)" d="M-3 0Q1-4 8 0Q2 3-3 0"/><path transform="translate(17 7) rotate(92)" d="M-3 0Q1-4 4 0Q2 3-3 0"/><path transform="translate(11 8) rotate(104)" d="M-3 0Q1-4 5 0Q2 3-3 0"/><path transform="translate(4 9) rotate(116)" d="M-3 0Q1-4 6 0Q2 3-3 0"/><path transform="translate(-4 9) rotate(128)" d="M-3 0Q1-4 7 0Q2 3-3 0"/><path transform="translate(-11 8) rotate(140)" d="M-3 0Q1-4 8 0Q2 3-3 0"/><path transform="translate(-17 7) rotate(152)" d="M-3 0Q1-4 4 0Q2 3-3 0"/><path transform="translate(-23 6) rotate(164)" d="M-3 0Q1-4 5 0Q2 3-3 0"/><path transform="translate(-28 4) rotate(176)" d="M-3 0Q1-4 6 0Q2 3-3 0"/><path transform="translate(-31 2) rotate(188)" d="M-3 0Q1-4 7 0Q2 3-3 0"/><path transform="translate(-33 -1) rotate(200)" d="M-3 0Q1-4 8 0Q2 3-3 0"/><path transform="translate(-34 -3) rotate(212)" d="M-3 0Q1-4 4 0Q2 3-3 0"/><path transform="translate(-33 -5) rotate(224)" d="M-3 0Q1-4 5 0Q2 3-3 0"/><path transform="translate(-31 -8) rotate(236)" d="M-3 0Q1-4 6 0Q2 3-3 0"/><path transform="translate(-28 -10) rotate(248)" d="M-3 0Q1-4 7 0Q2 3-3 0"/><path transform="translate(-23 -12) rotate(260)" d="M-3 0Q1-4 8 0Q2 3-3 0"/><path transform="translate(-17 -13) rotate(272)" d="M-3 0Q1-4 4 0Q2 3-3 0"/><path transform="translate(-11 -14) rotate(284)" d="M-3 0Q1-4 5 0Q2 3-3 0"/><path transform="translate(-4 -15) rotate(296)" d="M-3 0Q1-4 6 0Q2 3-3 0"/><path transform="translate(4 -15) rotate(308)" d="M-3 0Q1-4 7 0Q2 3-3 0"/><path transform="translate(11 -14) rotate(320)" d="M-3 0Q1-4 8 0Q2 3-3 0"/><path transform="translate(17 -13) rotate(332)" d="M-3 0Q1-4 4 0Q2 3-3 0"/><path transform="translate(23 -12) rotate(344)" d="M-3 0Q1-4 5 0Q2 3-3 0"/><path transform="translate(28 -10) rotate(356)" d="M-3 0Q1-4 6 0Q2 3-3 0"/><path transform="translate(31 -8) rotate(368)" d="M-3 0Q1-4 7 0Q2 3-3 0"/><path transform="translate(33 -5) rotate(380)" d="M-3 0Q1-4 8 0Q2 3-3 0"/><path d="M-37 3Q-43-4-34-7Q-33-14-25-11Q-21-18-12-15Q-4-24 5-17Q17-20 20-12Q30-14 32-6Q41-5 37 2Q35 8 27 6Q20 13 12 8Q6 14-2 9Q-8 14-16 8Q-22 12-26 7Q-35 10-37 3"/>
 </g><g id="grove"><path d="M-12 0Q-3-12-5-51Q-8-69-37-83L-17-75L-25-92L-12-76L-4-71L-2-104L3-82L17-98L4-75L4-60Q24-69 32-85L28-72L43-76Q0-60 3-37Q3-8 13 0L2-5L0 0L-3-5Z"/>
-<use xlink:href="#crown" transform="translate(-26 -87) scale(.68 .79)"/><use xlink:href="#crown" transform="translate(23 -77) scale(.74 .69)"/><use xlink:href="#crown" transform="translate(5 -103) scale(.87 1)"/>
+<g transform="translate(-26 -87) scale(.68 .79)"><g class="branch" style="animation-duration:7s;animation-delay:-1.37s"><use xlink:href="#crown"/></g></g><g transform="translate(23 -77) scale(.74 .69)"><g class="branch" style="animation-duration:7.7s;animation-delay:-2.74s"><use xlink:href="#crown"/></g></g><g transform="translate(5 -103) scale(.87 1)"><g class="branch" style="animation-duration:8.4s;animation-delay:-4.11s"><use xlink:href="#crown"/></g></g>
 <path d="M-37-84q8 54 17 0q-9 60-17 0M16-78q2 61 10 0q-8 72-10 0M-19-81l2 40 1-40Z"/></g>
 <path id="leaf" d="M0 0Q-6-48 15-76Q35-99 40-99L37-74L29-69L37-71L33-56L20-48L32-52Q25-29 7-26L22-65L4-26Z"/>
-<g id="fan"><use xlink:href="#leaf" transform="rotate(-87) scale(0.62 0.38)"/><use xlink:href="#leaf" transform="rotate(-60) scale(-0.72 0.62)"/><use xlink:href="#leaf" transform="rotate(-36) scale(0.62 0.71)"/><use xlink:href="#leaf" transform="rotate(-17) scale(-0.72 0.86)"/><use xlink:href="#leaf" transform="rotate(8) scale(0.62 0.73)"/><use xlink:href="#leaf" transform="rotate(37) scale(-0.72 0.59)"/><use xlink:href="#leaf" transform="rotate(61) scale(0.62 0.48)"/></g>
+<g id="fan"><g transform="rotate(-87) scale(0.62 0.38)"><g class="frond" style="animation-duration:7.1s;animation-delay:-5.48s"><use xlink:href="#leaf"/></g></g><g transform="rotate(-60) scale(-0.72 0.62)"><g class="frond" style="animation-duration:5s;animation-delay:-6.85s"><use xlink:href="#leaf"/></g></g><g transform="rotate(-36) scale(0.62 0.71)"><g class="frond" style="animation-duration:5.7s;animation-delay:-8.22s"><use xlink:href="#leaf"/></g></g><g transform="rotate(-17) scale(-0.72 0.86)"><g class="frond" style="animation-duration:6.4s;animation-delay:-9.59s"><use xlink:href="#leaf"/></g></g><g transform="rotate(8) scale(0.62 0.73)"><g class="frond" style="animation-duration:7.1s;animation-delay:-10.96s"><use xlink:href="#leaf"/></g></g><g transform="rotate(37) scale(-0.72 0.59)"><g class="frond" style="animation-duration:5s;animation-delay:-12.33s"><use xlink:href="#leaf"/></g></g><g transform="rotate(61) scale(0.62 0.48)"><g class="frond" style="animation-duration:5.7s;animation-delay:-13.70s"><use xlink:href="#leaf"/></g></g></g>
 </defs>
 <g fill="#673D31"><use xlink:href="#grove" transform="translate(0 157) scale(0.7 0.67)"/><use xlink:href="#grove" transform="translate(34 157) scale(0.7 1.0172651603813585)"/><use xlink:href="#grove" transform="translate(68 157) scale(0.7 0.9105550070998089)"/><use xlink:href="#grove" transform="translate(102 157) scale(0.7 0.7027906686661767)"/><use xlink:href="#grove" transform="translate(136 157) scale(0.7 1.0811084908679107)"/><use xlink:href="#grove" transform="translate(170 157) scale(0.7 0.7943027670191877)"/><use xlink:href="#grove" transform="translate(204 157) scale(0.7 0.7909224084592307)"/><use xlink:href="#grove" transform="translate(238 157) scale(0.7 1.0821472319258492)"/><use xlink:href="#grove" transform="translate(272 157) scale(0.7 0.7048130942936329)"/><use xlink:href="#grove" transform="translate(306 157) scale(0.7 0.906872374821755)"/><use xlink:href="#grove" transform="translate(340 157) scale(0.7 1.0200569929469752)"/><use xlink:href="#grove" transform="translate(374 157) scale(0.7 0.6700329051839848)"/><use xlink:href="#grove" transform="translate(408 157) scale(0.7 1.014430311288532)"/><use xlink:href="#grove" transform="translate(442 157) scale(0.7 0.9142280639670981)"/><use xlink:href="#grove" transform="translate(476 157) scale(0.7 0.7008237773782574)"/></g><g fill="#59362C"><use xlink:href="#grove" transform="translate(495 139) scale(0.5 0.44)"/><use xlink:href="#grove" transform="translate(525 137) scale(0.37 0.28)"/><use xlink:href="#grove" transform="translate(587 145) scale(0.52 0.46)"/><use xlink:href="#grove" transform="translate(625 146) scale(0.6 0.56)"/><use xlink:href="#grove" transform="translate(806 153) scale(0.74 1.2)"/></g>
 <g fill="#3E2823"><use xlink:href="#grove" transform="translate(18 224) scale(1.5 1.9)"/><use xlink:href="#grove" transform="translate(110 196) scale(1.19 1.24)"/><use xlink:href="#grove" transform="translate(184 210) scale(1.1 1.62)"/><use xlink:href="#grove" transform="translate(277 192) scale(1.16 1.16)"/><use xlink:href="#grove" transform="translate(349 215) scale(1.06 1.77)"/><use xlink:href="#grove" transform="translate(409 194) scale(0.86 1.24)"/><use xlink:href="#grove" transform="translate(465 195) scale(0.78 0.99)"/></g>
@@ -88,7 +98,7 @@
 <g stroke="#BB684D" stroke-linejoin="round">
 <ellipse cx="715" cy="181" rx="100" ry="13" fill="#191517" stroke="none"/>
 <path d="M641 90V57Q641 45 654 45H664V54H653V92ZM775 80V30H782V80" fill="#432B25"/>
-<path d="M778 30V14M769 24H787M773 19H783"/><circle cx="778" cy="13" r="2" fill="#E09177"/>
+<path d="M778 30V14M769 24H787M773 19H783"/><g class="beacon" stroke="none"><circle cx="778" cy="13" r="7" fill="#D97757" opacity=".23"/><circle cx="778" cy="13" r="3" fill="#D97757"/><circle cx="778" cy="13" r="1.8" fill="#FFF3ED"/></g>
 <path d="M633 83Q624 125 640 174Q699 192 787 174Q801 126 793 83Z" fill="url(#round-wall)"/>
 <path d="M633 83H793L791 114H635Z" fill="#31211F"/>
 <g aria-label="TAMFAR" fill="#EEC3B5" fill-rule="evenodd" stroke="none" transform="translate(654.38 90.85) scale(.070) translate(-188 -908)">
@@ -102,12 +112,12 @@
 <path d="M646 77Q653 55 666 49M671 77L682 49M752 77L742 49M777 77Q772 55 756 49" stroke="#704134" fill="none"/>
 <rect x="613" y="77" width="197" height="6" rx="3" fill="#271C1B"/>
 <path d="M673 52L689 22H699L710 52Z" fill="#3C2722"/><path d="M678 48H705M693 27L692 47" stroke="#D97757" stroke-width="3"/>
-<g transform="translate(686 18) rotate(-32)">
+<g transform="translate(686 18) rotate(-32)"><g class="dish">
 <path d="M-36 0Q0 49 36 0Z" fill="url(#dome)" stroke="#E7A893" stroke-width="1.7"/>
 <ellipse rx="36" ry="7" fill="#392521" stroke="#DD876A" stroke-width="1.6"/>
 <path d="M-22 0L0-22L22 0M0-22V3" fill="none" stroke="#D97757" stroke-width="1.5"/>
 <circle cy="-22" r="3" fill="#E09177" class="light"/>
-<path d="M-17 7Q-10 22 0 24Q10 22 17 7" fill="none" stroke="#653C30"/></g>
+<path d="M-17 7Q-10 22 0 24Q10 22 17 7" fill="none" stroke="#653C30"/></g></g>
 <path d="M621 114H805L795 121H631Z" fill="#211919"/>
 <rect x="644" y="125" width="97" height="44" rx="8" fill="#1D1718"/>
 <rect class="light" x="648" y="129" width="89" height="36" rx="5" fill="url(#glass)"/>
