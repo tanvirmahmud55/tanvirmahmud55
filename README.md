@@ -1,4 +1,4 @@
-![Tanvir Mahmud — Product Designer & Builder](profile-hero.svg)
+![Tanvir Mahmud — Product Designer & Builder](profile-hero.svg?v=2)
 
 ## About Me
 
