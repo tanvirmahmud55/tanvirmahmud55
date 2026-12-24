@@ -1,4 +1,8 @@
-![Tanvir Mahmud — Product Designer & Builder](https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/31dd9c3dd47c1b54376a0299e40fad6fccc09f76/profile-hero.svg)
+<p align="right">
+  <img src="https://komarev.com/ghpvc/?username=tanvirmahmud55&amp;label=Profile+views&amp;color=D97757&amp;style=flat" alt="Profile views" />
+</p>
+
+![Tanvir Mahmud — Product Designer & Builder](https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/3d98ee492500c3f308d65a1f697ed5b1d5e6889f/profile-hero.svg)
 
 ## About Me
 
