@@ -2,7 +2,7 @@
   <img src="https://komarev.com/ghpvc/?username=tanvirmahmud55&amp;label=Profile+views&amp;color=D97757&amp;style=flat" alt="Profile views" />
 </p>
 
-![Tanvir Mahmud — Product Designer & Builder](https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/72d11fba8a11df7529483397b78008ad39287bdf/profile-hero.svg)
+<img width="100%" src="https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/72d11fba8a11df7529483397b78008ad39287bdf/profile-hero.svg" alt="Tanvir Mahmud — Product Designer &amp; Builder">
 
 ## About Me
 
