@@ -1,4 +1,4 @@
-![Tanvir Mahmud — Product Designer & Builder](https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/2c73b210d6ff6b9c899742d047c9eb8f94ffaf43/profile-hero.svg)
+![Tanvir Mahmud — Product Designer & Builder](https://raw.githubusercontent.com/tanvirmahmud55/tanvirmahmud55/31dd9c3dd47c1b54376a0299e40fad6fccc09f76/profile-hero.svg)
 
 ## About Me
 
